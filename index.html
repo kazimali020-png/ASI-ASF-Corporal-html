@@ -1,0 +1,2940 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UKS Academy – ASF Test Preparation | ASF ASI & Corporal Online MCQs</title>
+<style>
+  :root {
+    --navy-950: #061224;
+    --navy-900: #0A1E3F;
+    --navy-800: #112D5E;
+    --navy-700: #1A438A;
+    --navy-600: #255BB8;
+    --navy-100: #EBF2FC;
+    --navy-50: #F4F8FE;
+    --gold: #D97706;
+    --gold-light: #FEF3C7;
+    --green: #059669;
+    --green-light: #D1FAE5;
+    --red: #DC2626;
+    --red-light: #FEE2E2;
+    --slate-900: #0F172A;
+    --slate-700: #334155;
+    --slate-600: #475569;
+    --slate-400: #94A3B8;
+    --slate-200: #E2E8F0;
+    --slate-100: #F1F5F9;
+    --white: #FFFFFF;
+    --radius: 12px;
+    --shadow-sm: 0 1px 3px rgba(10,30,63,0.08);
+    --shadow-md: 0 6px 20px rgba(10,30,63,0.10);
+    --shadow-lg: 0 14px 34px rgba(10,30,63,0.16);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: var(--navy-50);
+    color: var(--slate-900);
+    line-height: 1.55;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  .urdu-text {
+    font-family: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", "Urdu Typesetting", Tahoma, serif;
+    direction: rtl;
+    line-height: 2.1;
+  }
+
+  /* Header & Nav */
+  header {
+    background: linear-gradient(135deg, var(--navy-950), var(--navy-800));
+    color: var(--white);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: var(--shadow-md);
+  }
+  .nav-container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0.85rem 1.25rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    text-decoration: none;
+    color: var(--white);
+  }
+  .brand-badge {
+    width: 42px;
+    height: 42px;
+    background: var(--white);
+    color: var(--navy-900);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+    font-size: 1.05rem;
+    letter-spacing: -0.5px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+  }
+  .brand-title h1 { font-size: 1.15rem; font-weight: 800; letter-spacing: 0.2px; }
+  .brand-title p { font-size: 0.75rem; color: #CBD5E1; }
+
+  .nav-tabs {
+    display: flex;
+    gap: 0.4rem;
+    flex-wrap: wrap;
+  }
+  .nav-btn {
+    background: rgba(255,255,255,0.1);
+    color: var(--white);
+    border: 1px solid rgba(255,255,255,0.15);
+    padding: 0.5rem 0.9rem;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .nav-btn:hover { background: rgba(255,255,255,0.2); }
+  .nav-btn.active {
+    background: var(--white);
+    color: var(--navy-900);
+    border-color: var(--white);
+  }
+
+  /* Demo Banner */
+  .demo-strip {
+    background: #FEF3C7;
+    color: #92400E;
+    border-bottom: 1px solid #FDE68A;
+    font-size: 0.78rem;
+    padding: 0.45rem 1.25rem;
+    text-align: center;
+    font-weight: 500;
+  }
+
+  /* Main Container */
+  main {
+    max-width: 1280px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 1.5rem 1.25rem 3rem;
+    flex: 1;
+  }
+  .view { display: none; animation: fadeIn 0.25s ease; }
+  .view.active { display: block; }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+
+  /* Cards & Grids */
+  .card {
+    background: var(--white);
+    border-radius: var(--radius);
+    border: 1px solid var(--slate-200);
+    padding: 1.35rem;
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 1.25rem;
+  }
+  .hero {
+    background: linear-gradient(135deg, var(--navy-900) 0%, var(--navy-700) 100%);
+    color: var(--white);
+    border-radius: 16px;
+    padding: 2rem 1.75rem;
+    margin-bottom: 1.5rem;
+    box-shadow: var(--shadow-lg);
+    position: relative;
+    overflow: hidden;
+  }
+  .hero-badge {
+    display: inline-block;
+    background: rgba(255,255,255,0.16);
+    padding: 0.25rem 0.75rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+  }
+  .hero h2 { font-size: 1.75rem; font-weight: 800; margin-bottom: 0.5rem; line-height: 1.25; }
+  .hero p { color: #E2E8F0; max-width: 760px; font-size: 0.95rem; margin-bottom: 1.25rem; }
+  .hero-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 0.85rem;
+    margin-top: 1.25rem;
+  }
+  .hero-stat-box {
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.18);
+    border-radius: 10px;
+    padding: 0.75rem 1rem;
+  }
+  .hero-stat-box strong { display: block; font-size: 1.35rem; font-weight: 800; }
+  .hero-stat-box span { font-size: 0.78rem; color: #CBD5E1; }
+
+  .grid-modes {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1rem;
+  }
+  .mode-card {
+    background: var(--white);
+    border: 1px solid var(--slate-200);
+    border-radius: var(--radius);
+    padding: 1.2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+  }
+  .mode-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--navy-600);
+  }
+  .mode-tag {
+    display: inline-block;
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 0.2rem 0.55rem;
+    border-radius: 6px;
+    background: var(--navy-100);
+    color: var(--navy-800);
+    margin-bottom: 0.5rem;
+    width: fit-content;
+  }
+  .mode-card h3 { font-size: 1.05rem; color: var(--navy-900); margin-bottom: 0.35rem; }
+  .mode-card p { font-size: 0.84rem; color: var(--slate-600); margin-bottom: 1rem; }
+
+  /* Buttons & Inputs */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    padding: 0.58rem 1.05rem;
+    border-radius: 8px;
+    font-size: 0.86rem;
+    font-weight: 600;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: all 0.18s;
+    text-decoration: none;
+  }
+  .btn:disabled { opacity: 0.5; cursor: not-allowed; }
+  .btn-primary { background: var(--navy-800); color: var(--white); }
+  .btn-primary:hover:not(:disabled) { background: var(--navy-950); }
+  .btn-outline { background: var(--white); color: var(--navy-800); border-color: var(--navy-700); }
+  .btn-outline:hover:not(:disabled) { background: var(--navy-50); }
+  .btn-success { background: var(--green); color: var(--white); }
+  .btn-success:hover:not(:disabled) { background: #047857; }
+  .btn-danger { background: var(--red); color: var(--white); }
+  .btn-danger:hover:not(:disabled) { background: #B91C1C; }
+  .btn-warning { background: var(--gold); color: var(--white); }
+  .btn-sm { padding: 0.38rem 0.72rem; font-size: 0.78rem; }
+
+  select, input[type="text"], input[type="number"], input[type="password"], textarea {
+    width: 100%;
+    padding: 0.55rem 0.75rem;
+    border: 1px solid var(--slate-200);
+    border-radius: 8px;
+    font-size: 0.88rem;
+    font-family: inherit;
+    background: var(--white);
+    color: var(--slate-900);
+  }
+  select:focus, input:focus, textarea:focus {
+    outline: none;
+    border-color: var(--navy-600);
+    box-shadow: 0 0 0 3px rgba(37,91,184,0.12);
+  }
+  label { display: block; font-size: 0.8rem; font-weight: 600; color: var(--slate-700); margin-bottom: 0.3rem; }
+
+  .section-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+  }
+  .section-header h2 { font-size: 1.3rem; color: var(--navy-900); font-weight: 800; }
+
+  /* Subject Grid */
+  .subject-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 0.8rem;
+  }
+  .subject-item {
+    background: var(--white);
+    border: 1px solid var(--slate-200);
+    border-radius: 10px;
+    padding: 0.9rem 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.18s;
+  }
+  .subject-item:hover { border-color: var(--navy-700); background: var(--navy-50); }
+  .subject-item strong { font-size: 0.88rem; color: var(--navy-900); display: block; }
+  .subject-item small { font-size: 0.75rem; color: var(--slate-600); }
+
+  /* Exam Engine Layout */
+  .exam-topbar {
+    background: var(--navy-900);
+    color: var(--white);
+    border-radius: var(--radius);
+    padding: 0.9rem 1.2rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+  }
+  .timer-pill {
+    background: rgba(255,255,255,0.14);
+    padding: 0.4rem 0.9rem;
+    border-radius: 8px;
+    font-weight: 800;
+    font-size: 1.05rem;
+    font-variant-numeric: tabular-nums;
+  }
+  .timer-pill.danger { background: var(--red); animation: pulse 1s infinite; }
+  @keyframes pulse { 50% { opacity: 0.8; } }
+
+  .progress-wrap {
+    width: 100%;
+    height: 8px;
+    background: var(--slate-200);
+    border-radius: 999px;
+    overflow: hidden;
+    margin-bottom: 1rem;
+  }
+  .progress-bar {
+    height: 100%;
+    background: linear-gradient(90deg, var(--navy-700), var(--green));
+    transition: width 0.25s ease;
+  }
+
+  .exam-layout {
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: 1.25rem;
+    align-items: start;
+  }
+  @media (max-width: 900px) {
+    .exam-layout { grid-template-columns: 1fr; }
+  }
+
+  .q-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin-bottom: 0.85rem;
+  }
+  .badge {
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 0.2rem 0.6rem;
+    border-radius: 6px;
+    background: var(--slate-100);
+    color: var(--slate-700);
+  }
+  .badge-navy { background: var(--navy-100); color: var(--navy-800); }
+  .badge-gold { background: var(--gold-light); color: #92400E; }
+  .badge-green { background: var(--green-light); color: #065F46; }
+  .badge-red { background: var(--red-light); color: #991B1B; }
+
+  .q-statement {
+    font-size: 1.12rem;
+    font-weight: 700;
+    color: var(--slate-900);
+    margin-bottom: 1.15rem;
+  }
+  .options-list { display: flex; flex-direction: column; gap: 0.65rem; }
+  .option-btn {
+    width: 100%;
+    text-align: left;
+    background: var(--white);
+    border: 2px solid var(--slate-200);
+    border-radius: 10px;
+    padding: 0.85rem 1rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    cursor: pointer;
+    font-size: 0.94rem;
+    transition: all 0.15s;
+  }
+  .option-btn:hover:not(:disabled) { border-color: var(--navy-600); background: var(--navy-50); }
+  .option-btn.selected { border-color: var(--navy-800); background: var(--navy-100); font-weight: 600; }
+  .option-btn.correct { border-color: var(--green); background: var(--green-light); color: #064E3B; font-weight: 700; }
+  .option-btn.wrong { border-color: var(--red); background: var(--red-light); color: #7F1D1D; }
+
+  .opt-letter {
+    min-width: 28px;
+    height: 28px;
+    border-radius: 6px;
+    background: var(--slate-100);
+    color: var(--navy-900);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 0.82rem;
+  }
+  .option-btn.selected .opt-letter { background: var(--navy-800); color: var(--white); }
+  .option-btn.correct .opt-letter { background: var(--green); color: var(--white); }
+  .option-btn.wrong .opt-letter { background: var(--red); color: var(--white); }
+
+  .explanation-box {
+    margin-top: 1rem;
+    padding: 0.95rem 1.1rem;
+    background: var(--navy-50);
+    border-left: 4px solid var(--navy-700);
+    border-radius: 8px;
+    font-size: 0.88rem;
+  }
+
+  .exam-controls {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.6rem;
+    margin-top: 1.35rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--slate-200);
+  }
+
+  .palette-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 0.45rem;
+    margin: 0.75rem 0;
+  }
+  .pal-btn {
+    height: 36px;
+    border-radius: 7px;
+    border: 1px solid var(--slate-200);
+    background: var(--white);
+    font-weight: 700;
+    font-size: 0.8rem;
+    cursor: pointer;
+  }
+  .pal-btn.current { outline: 2px solid var(--navy-900); outline-offset: 1px; }
+  .pal-btn.answered { background: var(--green); color: var(--white); border-color: var(--green); }
+  .pal-btn.review { background: var(--gold); color: var(--white); border-color: var(--gold); }
+  .pal-btn.answered.review { background: linear-gradient(135deg, var(--green) 50%, var(--gold) 50%); color: var(--white); }
+
+  /* Results & Analytics */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 0.85rem;
+    margin-bottom: 1.25rem;
+  }
+  .kpi-card {
+    background: var(--white);
+    border: 1px solid var(--slate-200);
+    border-radius: 10px;
+    padding: 1rem;
+    text-align: center;
+  }
+  .kpi-card strong { display: block; font-size: 1.5rem; color: var(--navy-900); font-weight: 800; }
+  .kpi-card span { font-size: 0.78rem; color: var(--slate-600); font-weight: 600; }
+
+  .bar-row { margin-bottom: 0.75rem; }
+  .bar-label { display: flex; justify-content: space-between; font-size: 0.84rem; font-weight: 600; margin-bottom: 0.25rem; }
+  .bar-track { height: 10px; background: var(--slate-200); border-radius: 999px; overflow: hidden; }
+  .bar-fill { height: 100%; background: var(--navy-700); border-radius: 999px; }
+
+  /* Table */
+  .table-wrap { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+  th, td { padding: 0.7rem 0.8rem; text-align: left; border-bottom: 1px solid var(--slate-200); }
+  th { background: var(--navy-50); color: var(--navy-900); font-weight: 700; }
+
+  /* Modal */
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(6,18,36,0.65);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    z-index: 999;
+  }
+  .modal-backdrop.open { display: flex; }
+  .modal-box {
+    background: var(--white);
+    border-radius: 14px;
+    max-width: 540px;
+    width: 100%;
+    padding: 1.5rem;
+    box-shadow: var(--shadow-lg);
+    max-height: 90vh;
+    overflow-y: auto;
+  }
+
+  /* Alert Boxes */
+  .alert {
+    padding: 0.85rem 1rem;
+    border-radius: 8px;
+    font-size: 0.84rem;
+    margin-bottom: 1rem;
+  }
+  .alert-warn { background: var(--gold-light); color: #78350F; border: 1px solid #FCD34D; }
+  .alert-info { background: var(--navy-100); color: var(--navy-900); border: 1px solid #BFDBFE; }
+  .alert-danger { background: var(--red-light); color: #7F1D1D; border: 1px solid #FECACA; }
+
+  /* Footer */
+  footer {
+    background: var(--navy-950);
+    color: #CBD5E1;
+    padding: 1.75rem 1.25rem;
+    font-size: 0.82rem;
+    margin-top: auto;
+  }
+  .footer-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  .notice-box {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.14);
+    padding: 0.9rem 1rem;
+    border-radius: 8px;
+    color: #F8FAFC;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav-container">
+    <a href="#home" class="brand" onclick="switchView('home'); return false;">
+      <div class="brand-badge">UKS</div>
+      <div class="brand-title">
+        <h1>UKS Academy – ASF Test Preparation</h1>
+        <p>ASF ASI &amp; Corporal Complete Online MCQs Practice</p>
+      </div>
+    </a>
+    <nav class="nav-tabs" aria-label="Primary Navigation">
+      <button class="nav-btn active" data-view="home" onclick="switchView('home')">Home &amp; Modes</button>
+      <button class="nav-btn" data-view="bank" onclick="switchView('bank')">Question Bank</button>
+      <button class="nav-btn" data-view="dashboard" onclick="switchView('dashboard')">Student Dashboard</button>
+      <button class="nav-btn" data-view="admin" onclick="switchView('admin')">Admin Panel</button>
+      <button class="nav-btn" data-view="architecture" onclick="switchView('architecture')">Architecture &amp; Docs</button>
+    </nav>
+  </div>
+</header>
+
+<div class="demo-strip">
+  Functional Client-Side Demo (Browser Storage Mode) — Pre-loaded with original UKS Academy sample MCQs across all 20 syllabus subjects &amp; scalable JSON/CSV engine for 1,500–5,000+ questions.
+</div>
+
+<main>
+  <!-- ==================== VIEW 1: HOME & TEST MODES ==================== -->
+  <section id="view-home" class="view active">
+    <div class="hero">
+      <span class="hero-badge">UKS Academy Assessment Engine • www.uksacademy.com</span>
+      <h2>ASF ASI (BPS-11) &amp; Corporal (BPS-07) Original MCQs Portal</h2>
+      <p>
+        Independently authored examination preparation mapped to the 2016–2026 syllabus trends across English, Pakistan Affairs, Islamic Studies, Everyday Science, Mathematics, Analytical Reasoning, Aviation Security, and the ASF Act 1975.
+      </p>
+      <div style="display:flex; flex-wrap:wrap; gap:0.65rem;">
+        <button class="btn btn-success" onclick="startPresetTest('ASI_MOCK')">Start Full ASF ASI Mock</button>
+        <button class="btn btn-primary" style="background:#FFFFFF; color:#0A1E3F;" onclick="startPresetTest('CORPORAL_MOCK')">Start Full ASF Corporal Mock</button>
+        <button class="btn btn-warning" onclick="startPresetTest('DAILY_CHALLENGE')">Today's Daily Challenge</button>
+      </div>
+      <div class="hero-stats" id="hero-stats"></div>
+    </div>
+
+    <div class="section-header">
+      <h2>10 Examination &amp; Practice Modes</h2>
+      <span class="badge badge-navy">Randomized Questions &amp; Options</span>
+    </div>
+
+    <div class="grid-modes">
+      <div class="mode-card">
+        <div>
+          <span class="mode-tag">Mode A • Full Mock</span>
+          <h3>Full-Length ASF ASI Mock Test</h3>
+          <p>Comprehensive multi-subject simulation modeled on BPS-11 test weightage with strict countdown timer and integrity monitoring.</p>
+        </div>
+        <button class="btn btn-primary" onclick="startPresetTest('ASI_MOCK')">Launch ASI Mock</button>
+      </div>
+
+      <div class="mode-card">
+        <div>
+          <span class="mode-tag">Mode B • Full Mock</span>
+          <h3>Full-Length ASF Corporal Mock Test</h3>
+          <p>Balanced BPS-07 syllabus mock covering core GK, Pakistan Studies, Islamiat, Basic Math, English, and ASF duties.</p>
+        </div>
+        <button class="btn btn-primary" onclick="startPresetTest('CORPORAL_MOCK')">Launch Corporal Mock</button>
+      </div>
+
+      <div class="mode-card">
+        <div>
+          <span class="mode-tag">Mode C • Targeted</span>
+          <h3>Subject-Wise Practice Test</h3>
+          <p>Select any of the 20 official syllabus subjects and configure question count, difficulty, and Exam vs. Instant Practice mode.</p>
+        </div>
+        <button class="btn btn-outline" onclick="openCustomModal('SUBJECT')">Configure Subject Test</button>
+      </div>
+
+      <div class="mode-card">
+        <div>
+          <span class="mode-tag">Mode D • Granular</span>
+          <h3>Topic-Wise Practice Test</h3>
+          <p>Drill down into specific concepts such as ASF Act 1975, Prepositions, Indus Water Treaty, Algebra, or Aviation ICAO rules.</p>
+        </div>
+        <button class="btn btn-outline" onclick="openCustomModal('TOPIC')">Configure Topic Test</button>
+      </div>
+
+      <div class="mode-card">
+        <div>
+          <span class="mode-tag">Mode E • Sprint</span>
+          <h3>Random 25 MCQs Test</h3>
+          <p>Quick 20-minute mixed-subject drill ideal for mobile revision and daily retention checks.</p>
+        </div>
+        <button class="btn btn-primary" onclick="startRandomTest(25, 20)">Start 25 MCQs</button>
+      </div>
+
+      <div class="mode-card">
+        <div>
+          <span class="mode-tag">Mode F • Standard</span>
+          <h3>Random 50 MCQs Test</h3>
+          <p>Standard 45-minute half-length assessment drawing proportionally across all 20 syllabus categories.</p>
+        </div>
+        <button class="btn btn-primary" onclick="startRandomTest(50, 45)">Start 50 MCQs</button>
+      </div>
+
+      <div class="mode-card">
+        <div>
+          <span class="mode-tag">Mode G • Endurance</span>
+          <h3>Random 100 MCQs Test</h3>
+          <p>Full 90-minute endurance simulation across the entire UKS Academy original question bank.</p>
+        </div>
+        <button class="btn btn-primary" onclick="startRandomTest(100, 90)">Start 100 MCQs</button>
+      </div>
+
+      <div class="mode-card">
+        <div>
+          <span class="mode-tag">Mode H • Syllabus Trends</span>
+          <h3>Previous-Paper Topic Practice (2016–2026)</h3>
+          <p>Practice newly authored questions built around high-frequency historical exam concepts from 2016 through 2026.</p>
+        </div>
+        <button class="btn btn-outline" onclick="openCustomModal('YEAR_TREND')">Select Reference Era</button>
+      </div>
+
+      <div class="mode-card">
+        <div>
+          <span class="mode-tag">Mode I • Adaptive</span>
+          <h3>Weak Areas Practice</h3>
+          <p>Automatically compiles questions from your lowest-scoring subjects and previously missed questions.</p>
+        </div>
+        <button class="btn btn-warning" onclick="startWeakAreasTest()">Practice Weak Areas</button>
+      </div>
+
+      <div class="mode-card">
+        <div>
+          <span class="mode-tag">Mode J • Daily Streak</span>
+          <h3>Daily Challenge</h3>
+          <p>Deterministic daily 15-question mixed set refreshed every 24 hours for consistent preparation.</p>
+        </div>
+        <button class="btn btn-success" onclick="startPresetTest('DAILY_CHALLENGE')">Start Daily Challenge</button>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:1.75rem;">
+      <div class="section-header">
+        <h2>All 20 Syllabus Subject Categories</h2>
+        <span style="font-size:0.82rem; color:var(--slate-600);">Click any subject to start immediate practice</span>
+      </div>
+      <div class="subject-grid" id="home-subject-grid"></div>
+    </div>
+  </section>
+
+  <!-- ==================== VIEW 2: ACTIVE EXAM ENGINE ==================== -->
+  <section id="view-exam" class="view">
+    <div class="alert alert-warn" id="integrity-banner">
+      <strong>Examination Integrity Notice:</strong> Full-screen mode is recommended. Tab switches, window focus loss, and visibility changes are logged in your session report. <em>Note: Browser-based controls deter casual distraction but cannot guarantee complete prevention of external cheating.</em>
+    </div>
+
+    <div class="exam-topbar">
+      <div>
+        <strong id="exam-title" style="font-size:1.05rem;">ASF Mock Examination</strong>
+        <div style="font-size:0.78rem; color:#CBD5E1;" id="exam-subtitle">Mode: Examination • Tab Warnings: 0</div>
+      </div>
+      <div style="display:flex; align-items:center; gap:0.6rem; flex-wrap:wrap;">
+        <button class="btn btn-sm btn-outline" style="background:rgba(255,255,255,0.12); color:#fff; border-color:rgba(255,255,255,0.3);" onclick="toggleFullScreen()">Toggle Fullscreen</button>
+        <div class="timer-pill" id="exam-timer">00:00</div>
+        <button class="btn btn-sm btn-danger" onclick="confirmSubmitExam()">Submit Test</button>
+      </div>
+    </div>
+
+    <div class="progress-wrap">
+      <div class="progress-bar" id="exam-progress-bar" style="width:0%"></div>
+    </div>
+
+    <div class="exam-layout">
+      <div class="card">
+        <div class="q-meta" id="q-meta"></div>
+        <div class="q-statement" id="q-statement">Loading question...</div>
+        <div class="options-list" id="q-options"></div>
+        <div class="explanation-box" id="q-instant-explanation" style="display:none;"></div>
+
+        <div class="exam-controls">
+          <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+            <button class="btn btn-outline" id="btn-prev" onclick="navigateQuestion(-1)">&larr; Previous</button>
+            <button class="btn btn-primary" id="btn-next" onclick="navigateQuestion(1)">Next &rarr;</button>
+          </div>
+          <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+            <button class="btn btn-sm btn-warning" id="btn-review" onclick="toggleMarkReview()">Mark for Review</button>
+            <button class="btn btn-sm btn-outline" onclick="clearCurrentAnswer()">Clear Answer</button>
+            <button class="btn btn-sm btn-outline" id="btn-bookmark" onclick="toggleBookmarkCurrent()">Bookmark</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <strong style="font-size:0.92rem; color:var(--navy-900);">Question Navigation Panel</strong>
+        <div style="display:flex; gap:0.6rem; flex-wrap:wrap; font-size:0.72rem; margin-top:0.5rem; color:var(--slate-600);">
+          <span><b style="color:var(--green);">&#9632;</b> Answered</span>
+          <span><b style="color:var(--gold);">&#9632;</b> Review</span>
+          <span><b style="color:var(--slate-400);">&#9633;</b> Unseen</span>
+        </div>
+        <div class="palette-grid" id="question-palette"></div>
+        <div style="font-size:0.8rem; color:var(--slate-600); border-top:1px solid var(--slate-200); padding-top:0.65rem;" id="palette-summary"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== VIEW 3: RESULT & ANALYTICS ==================== -->
+  <section id="view-result" class="view">
+    <div class="section-header">
+      <h2>Examination Performance &amp; Diagnostic Report</h2>
+      <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+        <button class="btn btn-outline" onclick="repeatLastTest()">Repeat This Test</button>
+        <button class="btn btn-primary" onclick="switchView('dashboard')">View Student Dashboard</button>
+      </div>
+    </div>
+
+    <div class="kpi-grid" id="result-kpis"></div>
+
+    <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap:1.25rem;">
+      <div class="card">
+        <h3 style="font-size:1rem; color:var(--navy-900); margin-bottom:0.85rem;">Subject-Wise Accuracy Breakdown</h3>
+        <div id="result-subject-bars"></div>
+      </div>
+      <div class="card">
+        <h3 style="font-size:1rem; color:var(--navy-900); margin-bottom:0.85rem;">Strengths, Weaknesses &amp; Integrity Log</h3>
+        <div id="result-insights"></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="section-header">
+        <h3 style="font-size:1.05rem; color:var(--navy-900);">Detailed Question-by-Question Review</h3>
+        <div style="display:flex; gap:0.4rem;">
+          <button class="btn btn-sm btn-outline" onclick="renderResultReview('ALL')">All Questions</button>
+          <button class="btn btn-sm btn-danger" onclick="renderResultReview('INCORRECT')">Incorrect Only</button>
+          <button class="btn btn-sm btn-outline" onclick="renderResultReview('UNATTEMPTED')">Unattempted Only</button>
+        </div>
+      </div>
+      <div id="result-review-list"></div>
+    </div>
+  </section>
+
+  <!-- ==================== VIEW 4: QUESTION BANK EXPLORER ==================== -->
+  <section id="view-bank" class="view">
+    <div class="section-header">
+      <h2>UKS Academy Original Question Bank Explorer</h2>
+      <span class="badge badge-navy" id="bank-count-badge">0 Published MCQs</span>
+    </div>
+
+    <div class="card">
+      <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap:0.75rem; margin-bottom:1rem;">
+        <div>
+          <label for="filter-subject">Subject Category</label>
+          <select id="filter-subject" onchange="renderBankExplorer()">
+            <option value="ALL">All 20 Subjects</option>
+          </select>
+        </div>
+        <div>
+          <label for="filter-difficulty">Difficulty Level</label>
+          <select id="filter-difficulty" onchange="renderBankExplorer()">
+            <option value="ALL">All Difficulties</option>
+            <option value="Beginner">Beginner</option>
+            <option value="Intermediate">Intermediate</option>
+            <option value="Advanced">Advanced</option>
+          </select>
+        </div>
+        <div>
+          <label for="filter-search">Search Keyword / Topic / ID</label>
+          <input type="text" id="filter-search" placeholder="e.g., ASF Act, Preposition, K2..." oninput="renderBankExplorer()">
+        </div>
+      </div>
+      <div id="bank-list"></div>
+    </div>
+  </section>
+
+  <!-- ==================== VIEW 5: STUDENT DASHBOARD ==================== -->
+  <section id="view-dashboard" class="view">
+    <div class="section-header">
+      <h2>Student Progress &amp; Analytics Dashboard</h2>
+      <button class="btn btn-sm btn-danger" onclick="resetStudentProgress()">Reset Local Demo Stats</button>
+    </div>
+
+    <div class="kpi-grid" id="dash-kpis"></div>
+
+    <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap:1.25rem;">
+      <div class="card">
+        <h3 style="font-size:1rem; color:var(--navy-900); margin-bottom:0.85rem;">Subject-Wise Mastery Chart</h3>
+        <div id="dash-subject-chart"></div>
+      </div>
+      <div class="card">
+        <h3 style="font-size:1rem; color:var(--navy-900); margin-bottom:0.85rem;">Recommended Practice Topics</h3>
+        <div id="dash-recommendations"></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 style="font-size:1rem; color:var(--navy-900); margin-bottom:0.85rem;">Recent Test History</h3>
+      <div class="table-wrap" id="dash-history-table"></div>
+    </div>
+
+    <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap:1.25rem;">
+      <div class="card">
+        <div class="section-header">
+          <h3 style="font-size:1rem; color:var(--navy-900);">Incorrect Question History (<span id="wrong-count">0</span>)</h3>
+          <button class="btn btn-sm btn-warning" onclick="startIncorrectPoolTest()">Practice Missed MCQs</button>
+        </div>
+        <div id="dash-wrong-list"></div>
+      </div>
+      <div class="card">
+        <div class="section-header">
+          <h3 style="font-size:1rem; color:var(--navy-900);">Bookmarked Questions (<span id="saved-count">0</span>)</h3>
+          <button class="btn btn-sm btn-primary" onclick="startBookmarkedTest()">Practice Saved MCQs</button>
+        </div>
+        <div id="dash-saved-list"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== VIEW 6: ADMIN PANEL ==================== -->
+  <section id="view-admin" class="view">
+    <div class="section-header">
+      <h2>Admin Question Bank &amp; Quality Control Panel</h2>
+      <span class="badge badge-gold">Local Demo Auth + Production Architecture</span>
+    </div>
+
+    <div id="admin-login-box" class="card" style="max-width:460px; margin:1.5rem auto;">
+      <h3 style="color:var(--navy-900); margin-bottom:0.5rem;">Administrator Access</h3>
+      <p style="font-size:0.84rem; color:var(--slate-600); margin-bottom:1rem;">
+        Enter the demo administrator PIN to manage questions, run originality/duplicate checks, and import/export JSON or CSV banks. (Demo PIN: <strong>UKS2026</strong>)
+      </p>
+      <div style="margin-bottom:0.85rem;">
+        <label for="admin-pin">Admin Access Passcode</label>
+        <input type="password" id="admin-pin" placeholder="Enter UKS2026">
+      </div>
+      <button class="btn btn-primary" style="width:100%;" onclick="unlockAdmin()">Unlock Admin Dashboard</button>
+    </div>
+
+    <div id="admin-workspace" style="display:none;">
+      <div class="alert alert-info" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem;">
+        <span><strong>Admin Session Active:</strong> Changes persist in browser storage for this demo. Use JSON/CSV Export to back up your 1,500–5,000+ MCQ repository.</span>
+        <button class="btn btn-sm btn-outline" onclick="lockAdmin()">Lock Admin Panel</button>
+      </div>
+
+      <!-- Import / Export / Bulk Generator -->
+      <div class="card">
+        <h3 style="font-size:1rem; color:var(--navy-900); margin-bottom:0.75rem;">Bulk Question Bank Import, Export &amp; Originality Audit</h3>
+        <div style="display:flex; flex-wrap:wrap; gap:0.6rem; margin-bottom:1rem;">
+          <button class="btn btn-primary btn-sm" onclick="exportQuestionsJSON()">Export Bank (JSON)</button>
+          <button class="btn btn-outline btn-sm" onclick="exportQuestionsCSV()">Export Bank (CSV)</button>
+          <button class="btn btn-warning btn-sm" onclick="runDuplicateAudit()">Run Duplicate &amp; Similarity Check</button>
+          <button class="btn btn-success btn-sm" onclick="document.getElementById('import-file').click()">Import JSON / CSV File</button>
+          <input type="file" id="import-file" accept=".json,.csv" style="display:none;" onchange="handleFileImport(event)">
+        </div>
+        <div id="admin-audit-output"></div>
+      </div>
+
+      <!-- Add / Edit Question Form -->
+      <div class="card">
+        <h3 style="font-size:1rem; color:var(--navy-900); margin-bottom:0.85rem;" id="admin-form-title">Add New Original MCQ</h3>
+        <input type="hidden" id="edit-q-id">
+        <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap:0.75rem; margin-bottom:0.75rem;">
+          <div>
+            <label for="adm-subject">Subject (20 Categories)</label>
+            <select id="adm-subject"></select>
+          </div>
+          <div>
+            <label for="adm-topic">Topic / Sub-concept</label>
+            <input type="text" id="adm-topic" placeholder="e.g., ASF Act 1975 Section 7">
+          </div>
+          <div>
+            <label for="adm-difficulty">Difficulty Level</label>
+            <select id="adm-difficulty">
+              <option value="Beginner">Beginner</option>
+              <option value="Intermediate">Intermediate</option>
+              <option value="Advanced">Advanced</option>
+            </select>
+          </div>
+          <div>
+            <label for="adm-ref">Reference Era / Syllabus Tag</label>
+            <input type="text" id="adm-ref" placeholder="e.g., 2026 Syllabus Trend">
+          </div>
+        </div>
+
+        <div style="margin-bottom:0.75rem;">
+          <label for="adm-statement">Original Question Statement (English or Urdu)</label>
+          <textarea id="adm-statement" rows="2" placeholder="Write a freshly authored question statement..."></textarea>
+        </div>
+
+        <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap:0.75rem; margin-bottom:0.75rem;">
+          <div><label for="adm-opt-a">Option A</label><input type="text" id="adm-opt-a"></div>
+          <div><label for="adm-opt-b">Option B</label><input type="text" id="adm-opt-b"></div>
+          <div><label for="adm-opt-c">Option C</label><input type="text" id="adm-opt-c"></div>
+          <div><label for="adm-opt-d">Option D</label><input type="text" id="adm-opt-d"></div>
+        </div>
+
+        <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap:0.75rem; margin-bottom:0.75rem;">
+          <div>
+            <label for="adm-correct">Correct Option</label>
+            <select id="adm-correct">
+              <option value="0">Option A</option>
+              <option value="1">Option B</option>
+              <option value="2">Option C</option>
+              <option value="3">Option D</option>
+            </select>
+          </div>
+          <div>
+            <label for="adm-concept">Relevant Learning Concept</label>
+            <input type="text" id="adm-concept" placeholder="e.g., Aviation Legal Framework">
+          </div>
+          <div>
+            <label for="adm-status">Editorial Verification Status</label>
+            <select id="adm-status">
+              <option value="published">Published (Verified)</option>
+              <option value="flagged">Flagged for Editorial Verification</option>
+              <option value="unpublished">Unpublished Draft</option>
+            </select>
+          </div>
+        </div>
+
+        <div style="margin-bottom:0.85rem;">
+          <label for="adm-explanation">Original Explanation in Simple English</label>
+          <textarea id="adm-explanation" rows="2" placeholder="Explain clearly why the correct option is accurate..."></textarea>
+        </div>
+
+        <div style="display:flex; gap:0.6rem;">
+          <button class="btn btn-primary" onclick="saveAdminQuestion()">Save MCQ to Bank</button>
+          <button class="btn btn-outline" onclick="clearAdminForm()">Clear Form</button>
+        </div>
+      </div>
+
+      <!-- Manage Existing Questions -->
+      <div class="card">
+        <div class="section-header">
+          <h3 style="font-size:1rem; color:var(--navy-900);">Manage Questions &amp; Editorial Flags</h3>
+          <input type="text" id="admin-search" placeholder="Filter by ID, text, or subject..." style="max-width:280px;" oninput="renderAdminTable()">
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Subject &amp; Topic</th>
+                <th>Question</th>
+                <th>Status</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="admin-q-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Student Results Review -->
+      <div class="card">
+        <h3 style="font-size:1rem; color:var(--navy-900); margin-bottom:0.75rem;">Candidate Attempt Logs (Current Device Session)</h3>
+        <div class="table-wrap" id="admin-results-table"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== VIEW 7: ARCHITECTURE & DEPLOYMENT DOCS ==================== -->
+  <section id="view-architecture" class="view">
+    <div class="card">
+      <h2 style="color:var(--navy-900); margin-bottom:0.5rem;">Production Architecture, Copyright Compliance &amp; Deployment Guide</h2>
+      <p style="color:var(--slate-600); font-size:0.9rem; margin-bottom:1.25rem;">
+        Technical blueprint for scaling <strong>UKS Academy – ASF Test Preparation</strong> (www.uksacademy.com) from a single-file client-side demo to a commercial multi-user examination platform supporting 5,000+ MCQs.
+      </p>
+
+      <h3 style="font-size:1.05rem; color:var(--navy-800); margin:1rem 0 0.4rem;">1. Demo vs. Production Backend Separation</h3>
+      <p style="font-size:0.88rem; color:var(--slate-700); margin-bottom:0.75rem;">
+        In this single-file <code>index.html</code> build, questions, student history, bookmarks, and admin edits are stored in browser <code>localStorage</code> so every feature works offline without exposed API keys. For commercial multi-user deployment across thousands of candidates:
+      </p>
+      <ul style="margin-left:1.25rem; font-size:0.88rem; color:var(--slate-700); display:grid; gap:0.35rem;">
+        <li><strong>Database Storage (PostgreSQL / Supabase):</strong> Store questions in a <code>questions</code> table with Row-Level Security (RLS) so candidates only read published questions while answer verification and scoring happen server-side via Edge Functions.</li>
+        <li><strong>Authentication (Supabase Auth / Firebase Auth):</strong> Replace the demo PIN with JWT-backed Role-Based Access Control (<code>role = 'admin'</code> vs. <code>role = 'student'</code>).</li>
+        <li><strong>Server-Side Exam Grading:</strong> Never send <code>correctIndex</code> to the client during live Examination Mode; grade submitted option UUIDs on the server to prevent network inspection cheating.</li>
+      </ul>
+
+      <h3 style="font-size:1.05rem; color:var(--navy-800); margin:1.15rem 0 0.4rem;">2. Question Bank JSON Schema (1,500 to 5,000+ Scalability)</h3>
+      <pre style="background:var(--navy-950); color:#E2E8F0; padding:1rem; border-radius:8px; overflow-x:auto; font-size:0.8rem;">{
+  "id": "UKS-ASF-001",
+  "subject": "ASF Departmental Knowledge",
+  "topic": "ASF Act 1975 – Legal Mandate",
+  "difficulty": "Intermediate",
+  "statement": "Under which federal legislation was Pakistan's Airports Security Force formally constituted?",
+  "options": ["Airports Security Force Act, 1975", "Civil Aviation Ordinance, 1960", "Pakistan Penal Code, 1860", "Defence of Pakistan Rules, 1971"],
+  "correctIndex": 0,
+  "explanation": "The Airports Security Force was established under the ASF Act, 1975 (Act LXXVII of 1975) to safeguard civil aviation installations.",
+  "concept": "Statutory origin of ASF",
+  "referenceEra": "2016–2026 Core Syllabus",
+  "status": "published"
+}</pre>
+
+      <h3 style="font-size:1.05rem; color:var(--navy-800); margin:1.15rem 0 0.4rem;">3. Installation &amp; Deployment Instructions</h3>
+      <ol style="margin-left:1.25rem; font-size:0.88rem; color:var(--slate-700); display:grid; gap:0.35rem;">
+        <li>Save this complete code as <code>index.html</code>.</li>
+        <li><strong>GitHub Pages / Cloudflare Pages / Netlify:</strong> Push <code>index.html</code> to your repository (e.g., <code>asf-test-portal</code>) and attach custom subdomain <code>asf.uksacademy.com</code> or embed inside Blogger at <code>www.uksacademy.com</code>.</li>
+        <li><strong>Bulk Question Expansion:</strong> Prepare batches of 100–500 original MCQs in JSON or CSV matching the schema above and upload via <em>Admin Panel &rarr; Import JSON / CSV File</em>, then run the built-in Jaccard similarity check to prevent duplicates.</li>
+      </ol>
+    </div>
+  </section>
+</main>
+
+<!-- ==================== CUSTOM TEST CONFIG MODAL ==================== -->
+<div class="modal-backdrop" id="custom-modal">
+  <div class="modal-box">
+    <div class="section-header">
+      <h3 style="color:var(--navy-900);" id="modal-title">Configure Custom Test</h3>
+      <button class="btn btn-sm btn-outline" onclick="closeCustomModal()">&times;</button>
+    </div>
+    <div style="display:grid; gap:0.85rem;">
+      <div id="modal-subject-wrap">
+        <label for="cfg-subject">Select Subject</label>
+        <select id="cfg-subject" onchange="populateTopicsForSubject()"></select>
+      </div>
+      <div id="modal-topic-wrap" style="display:none;">
+        <label for="cfg-topic">Select Topic</label>
+        <select id="cfg-topic"></select>
+      </div>
+      <div id="modal-era-wrap" style="display:none;">
+        <label for="cfg-era">Select Reference Syllabus Era</label>
+        <select id="cfg-era">
+          <option value="ALL">All Syllabus Eras (2016–2026)</option>
+          <option value="2025-2026">Recent Pattern Trends (2025–2026)</option>
+          <option value="2021-2023">Mid-Period Pattern Trends (2021–2023)</option>
+          <option value="2016-2020">Foundational Pattern Trends (2016–2020)</option>
+        </select>
+      </div>
+      <div>
+        <label for="cfg-difficulty">Difficulty Level</label>
+        <select id="cfg-difficulty">
+          <option value="ALL">Mixed (Beginner, Intermediate &amp; Advanced)</option>
+          <option value="Beginner">Beginner</option>
+          <option value="Intermediate">Intermediate</option>
+          <option value="Advanced">Advanced</option>
+        </select>
+      </div>
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:0.75rem;">
+        <div>
+          <label for="cfg-count">Number of Questions</label>
+          <input type="number" id="cfg-count" min="5" max="100" value="15">
+        </div>
+        <div>
+          <label for="cfg-duration">Duration (Minutes)</label>
+          <input type="number" id="cfg-duration" min="2" max="120" value="15">
+        </div>
+      </div>
+      <div>
+        <label for="cfg-mode">Test Delivery Mode</label>
+        <select id="cfg-mode">
+          <option value="EXAM">Examination Mode (Answers revealed after submission)</option>
+          <option value="PRACTICE">Practice Mode (Instant feedback &amp; explanation per question)</option>
+        </select>
+      </div>
+      <div style="display:flex; justify-content:flex-end; gap:0.5rem; margin-top:0.5rem;">
+        <button class="btn btn-outline" onclick="closeCustomModal()">Cancel</button>
+        <button class="btn btn-primary" onclick="launchConfiguredTest()">Start Test Now</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== CONFIRM SUBMIT MODAL ==================== -->
+<div class="modal-backdrop" id="confirm-modal">
+  <div class="modal-box" style="max-width:420px;">
+    <h3 style="color:var(--navy-900); margin-bottom:0.5rem;">Confirm Final Submission</h3>
+    <p id="confirm-summary-text" style="font-size:0.9rem; color:var(--slate-700); margin-bottom:1rem;"></p>
+    <div style="display:flex; justify-content:flex-end; gap:0.5rem;">
+      <button class="btn btn-outline" onclick="document.getElementById('confirm-modal').classList.remove('open')">Continue Test</button>
+      <button class="btn btn-danger" onclick="finalizeExam('Manual Submission')">Yes, Submit Final Test</button>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div class="notice-box">
+      <strong>Copyright &amp; Ownership Notice:</strong> UKS Academy is an independent educational practice platform. Its question bank is independently developed for learning and examination preparation. It is not affiliated with, endorsed by, or operated by the Airports Security Force (ASF) or any original past-paper publisher.
+    </div>
+    <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:0.5rem;">
+      <span>&copy; 2026 UKS Academy (<a href="https://www.uksacademy.com" style="color:#93C5FD;" target="_blank" rel="noopener">www.uksacademy.com</a>) • Independently Authored Educational Content</span>
+      <span>Built for Mobile &amp; Desktop Web Accessibility</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+// ==================== 1. SYLLABUS CATEGORIES ====================
+const SUBJECTS = [
+  "English Grammar",
+  "English Vocabulary",
+  "Synonyms and Antonyms",
+  "Idioms and Phrases",
+  "Sentence Completion",
+  "Pakistan Affairs",
+  "Islamic Studies",
+  "General Knowledge",
+  "Current Affairs",
+  "World Geography",
+  "Pakistan Geography",
+  "Everyday Science",
+  "Computer Knowledge",
+  "Mathematics",
+  "Analytical Reasoning",
+  "Intelligence Tests",
+  "History",
+  "Constitution and Civics",
+  "ASF Departmental Knowledge",
+  "Airport Security and Aviation Basics"
+];
+
+// ==================== 2. INDEPENDENTLY AUTHORED ORIGINAL QUESTION BANK ====================
+// Every item is freshly written based on conceptual syllabus themes across 2016-2026 without reproducing source text.
+const INITIAL_QUESTIONS = [
+  // 1. English Grammar
+  {
+    id: "UKS-EG-001", subject: "English Grammar", topic: "Prepositions of Preference", difficulty: "Beginner",
+    statement: "Select the grammatically accurate preposition to complete the sentence: 'Most aviation cadets prefer disciplined routine ______ unstructured schedules.'",
+    options: ["to", "than", "over than", "against"],
+    correctIndex: 0,
+    explanation: "The verb 'prefer' takes the preposition 'to' when comparing two nouns or gerunds directly (prefer X to Y).",
+    concept: "Collocational prepositions with verbs of preference",
+    referenceEra: "2025-2026", status: "published"
+  },
+  {
+    id: "UKS-EG-002", subject: "English Grammar", topic: "Conditional Sentences", difficulty: "Intermediate",
+    statement: "Identify the correct verb form for the second conditional clause: 'If the security officer ______ the luggage tag earlier, the delay would not occur.'",
+    options: ["noticed", "notices", "had noticed", "will notice"],
+    correctIndex: 0,
+    explanation: "In a Type 2 conditional sentence (If + simple past, would + base verb), 'noticed' properly pairs with 'would not occur'.",
+    concept: "Second conditional tense harmony",
+    referenceEra: "2025-2026", status: "published"
+  },
+  {
+    id: "UKS-EG-003", subject: "English Grammar", topic: "Direct and Indirect Narration", difficulty: "Intermediate",
+    statement: "Convert the imperative sentence into indirect narration: The instructor said to the trainees, 'Never leave your post unattended.'",
+    options: [
+      "The instructor ordered the trainees never to leave their post unattended.",
+      "The instructor said the trainees never leave your post unattended.",
+      "The instructor asked to the trainees not leave their post.",
+      "The instructor ordered that never leave their post unattended."
+    ],
+    correctIndex: 0,
+    explanation: "Imperative commands change 'said to' into 'ordered/instructed' and link the negative infinitive using 'never to + base verb'.",
+    concept: "Reported speech for negative imperatives",
+    referenceEra: "2021-2023", status: "published"
+  },
+  {
+    id: "UKS-EG-004", subject: "English Grammar", topic: "Parts of Speech", difficulty: "Beginner",
+    statement: "In the statement 'Integrity remains the cornerstone of public service,' what grammatical category does the word 'Integrity' belong to?",
+    options: ["Abstract Noun", "Collective Noun", "Demonstrative Pronoun", "Attributive Adjective"],
+    correctIndex: 0,
+    explanation: "'Integrity' names an intangible moral quality rather than a physical object, classifying it as an abstract noun.",
+    concept: "Classification of nouns",
+    referenceEra: "2021-2023", status: "published"
+  },
+  {
+    id: "UKS-EG-005", subject: "English Grammar", topic: "Active and Passive Voice", difficulty: "Advanced",
+    statement: "Choose the accurate passive transformation: 'Who authorized the emergency runway clearance?'",
+    options: [
+      "By whom was the emergency runway clearance authorized?",
+      "Who was authorized the emergency runway clearance?",
+      "By who the emergency runway clearance was authorized?",
+      "Whom was the emergency runway clearance authorized by?"
+    ],
+    correctIndex: 0,
+    explanation: "Interrogative sentences beginning with 'Who' in simple past active voice transform into 'By whom + was/were + subject + past participle'.",
+    concept: "Interrogative passive voice structure",
+    referenceEra: "2016-2020", status: "published"
+  },
+
+  // 2. English Vocabulary
+  {
+    id: "UKS-EV-001", subject: "English Vocabulary", topic: "One-Word Substitution", difficulty: "Intermediate",
+    statement: "What single term denotes a written account of a person's life composed by that individual?",
+    options: ["Autobiography", "Biography", "Chronicle", "Bibliography"],
+    correctIndex: 0,
+    explanation: "An autobiography is a self-written life narrative, whereas a biography is written by someone else.",
+    concept: "Literary and biographical terminology",
+    referenceEra: "2025-2026", status: "published"
+  },
+  {
+    id: "UKS-EV-002", subject: "English Vocabulary", topic: "Orthography & Spelling", difficulty: "Beginner",
+    statement: "Identify the word that is spelled according to standard English orthography:",
+    options: ["Accommodate", "Acommodate", "Accomodate", "Acomodate"],
+    correctIndex: 0,
+    explanation: "'Accommodate' correctly contains a double 'c' and a double 'm'.",
+    concept: "Double-consonant spelling rules",
+    referenceEra: "2025-2026", status: "published"
+  },
+  {
+    id: "UKS-EV-003", subject: "English Vocabulary", topic: "Foreign Expressions in English", difficulty: "Intermediate",
+    statement: "In legal and administrative contexts, what does the Latin phrase 'Prima facie' signify?",
+    options: ["Based on first impression or accepted as correct until proved otherwise", "In secret without witnesses", "Beyond the legal authority of an official", "In exchange for an equal favor"],
+    correctIndex: 0,
+    explanation: "'Prima facie' literally translates to 'at first sight' and refers to evidence sufficient to establish a fact unless rebutted.",
+    concept: "Common Latin legal phrases",
+    referenceEra: "2021-2023", status: "published"
+  },
+  {
+    id: "UKS-EV-004", subject: "English Vocabulary", topic: "Phobias & Root Words", difficulty: "Advanced",
+    statement: "Which term specifically describes an irrational fear or aversion toward books?",
+    options: ["Bibliophobia", "Claustrophobia", "Acrophobia", "Xenophobia"],
+    correctIndex: 0,
+    explanation: "Derived from Greek 'biblion' (book) and 'phobos' (fear), bibliophobia denotes the fear of books.",
+    concept: "Greek root prefixes in English vocabulary",
+    referenceEra: "2021-2023", status: "published"
+  },
+
+  // 3. Synonyms and Antonyms
+  {
+    id: "UKS-SA-001", subject: "Synonyms and Antonyms", topic: "Synonyms", difficulty: "Beginner",
+    statement: "Select the word closest in meaning to 'Gregarious':",
+    options: ["Sociable", "Solitary", "Hostile", "Apathetic"],
+    correctIndex: 0,
+    explanation: "'Gregarious' describes a person who enjoys company and social interaction, making 'sociable' its direct synonym.",
+    concept: "Contextual vocabulary equivalence",
+    referenceEra: "2025-2026", status: "published"
+  },
+  {
+    id: "UKS-SA-002", subject: "Synonyms and Antonyms", topic: "Antonyms", difficulty: "Intermediate",
+    statement: "Choose the word most nearly opposite in meaning to 'Obsolete':",
+    options: ["Contemporary", "Archaic", "Outmoded", "Defunct"],
+    correctIndex: 0,
+    explanation: "'Obsolete' means no longer produced or out of date; 'contemporary' means belonging to the present time.",
+    concept: "Temporal contrast in adjectives",
+    referenceEra: "2025-2026", status: "published"
+  },
+  {
+    id: "UKS-SA-003", subject: "Synonyms and Antonyms", topic: "Synonyms", difficulty: "Intermediate",
+    statement: "Identify the closest synonym for 'Exonerate':",
+    options: ["Absolve", "Incriminate", "Convict", "Reprimand"],
+    correctIndex: 0,
+    explanation: "To 'exonerate' is to officially clear someone from blame or fault, which aligns with 'absolve'.",
+    concept: "Formal verbs of judicial clearance",
+    referenceEra: "2021-2023", status: "published"
+  },
+  {
+    id: "UKS-SA-004", subject: "Synonyms and Antonyms", topic: "Antonyms", difficulty: "Advanced",
+    statement: "Select the most accurate antonym for 'Dearth':",
+    options: ["Abundance", "Scarcity", "Famine", "Deficiency"],
+    correctIndex: 0,
+    explanation: "'Dearth' refers to a severe shortage or lack of something, whereas 'abundance' denotes a plentiful supply.",
+    concept: "Quantity and sufficiency antonyms",
+    referenceEra: "2016-2020", status: "published"
+  },
+
+  // 4. Idioms and Phrases
+  {
+    id: "UKS-IP-001", subject: "Idioms and Phrases", topic: "Idiomatic Expressions", difficulty: "Beginner",
+    statement: "What does the idiom 'To keep someone at arm's length' imply?",
+    options: ["To avoid intimacy or maintain a safe distance", "To measure physical height accurately", "To offer unconditional financial assistance", "To surrender without resistance"],
+    correctIndex: 0,
+    explanation: "Keeping someone at arm's length means avoiding close involvement or familiarity with them.",
+    concept: "Figurative spatial idioms",
+    referenceEra: "2025-2026", status: "published"
+  },
+  {
+    id: "UKS-IP-002", subject: "Idioms and Phrases", topic: "Idiomatic Expressions", difficulty: "Intermediate",
+    statement: "Identify the intended meaning of the expression 'To fish in troubled waters':",
+    options: ["To seek personal advantage from a chaotic or difficult situation", "To conduct marine research during storms", "To resolve a dispute peacefully", "To waste effort on impossible tasks"],
+    correctIndex: 0,
+    explanation: "The idiom refers to exploiting confusion, crisis, or disorder for one's own benefit.",
+    concept: "Proverbial metaphors",
+    referenceEra: "2025-2026", status: "published"
+  },
+  {
+    id: "UKS-IP-003", subject: "Idioms and Phrases", topic: "Idiomatic Expressions", difficulty: "Beginner",
+    statement: "If a negotiator decides 'to bury the hatchet', what action are they taking?",
+    options: ["Ending a longstanding conflict and making peace", "Concealing evidence from investigators", "Preparing for an imminent battle", "Postponing an urgent decision"],
+    correctIndex: 0,
+    explanation: "'Bury the hatchet' is an idiom meaning to cease hostilities and reconcile differences.",
+    concept: "Historical conflict idioms",
+    referenceEra: "2025-2026", status: "published"
+  },
+  {
+    id: "UKS-IP-004", subject: "Idioms and Phrases", topic: "Idiomatic Expressions", difficulty: "Intermediate",
+    statement: "What is the figurative meaning of 'Once in a blue moon'?",
+    options: ["On extremely rare occasions", "Every lunar month", "During nighttime emergencies", "With predictable regularity"],
+    correctIndex: 0,
+    explanation: "The phrase describes an event that happens very seldom.",
+    concept: "Frequency idioms",
+    referenceEra: "2025-2026", status: "published"
+  },
+
+  // 5. Sentence Completion
+  {
+    id: "UKS-SC-001", subject: "Sentence Completion", topic: "Contextual Diction", difficulty: "Intermediate",
+    statement: "Complete the sentence with the most fitting word: 'Because the investigation remains confidential, the spokesperson declined to ______ sensitive operational details.'",
+    options: ["divulge", "fabricate", "obscure", "rescind"],
+    correctIndex: 0,
+    explanation: "'Divulge' means to make private or sensitive information known, which fits the context of confidentiality.",
+    concept: "Semantic coherence in formal prose",
+    referenceEra: "2025-2026", status: "published"
+  },
+  {
+    id: "UKS-SC-002", subject: "Sentence Completion", topic: "Logical Contrast", difficulty: "Intermediate",
+    statement: "Choose the best option: 'Constitutional reforms rarely happen overnight; rather, institutional evolution is typically ______.'",
+    options: ["gradual", "instantaneous", "erratic", "negligible"],
+    correctIndex: 0,
+    explanation: "The contrast marker 'rather' signals an opposite to 'overnight', making 'gradual' (step-by-step over time) the logical choice.",
+    concept: "Contrastive discourse markers",
+    referenceEra: "2025-2026", status: "published"
+  },
+  {
+    id: "UKS-SC-003", subject: "Sentence Completion", topic: "Contextual Diction", difficulty: "Beginner",
+    statement: "Select the appropriate word: 'After standing abandoned for decades, the heritage warehouse fell into a ______ condition requiring urgent repair.'",
+    options: ["dilapidated", "pristine", "fortified", "immaculate"],
+    correctIndex: 0,
+    explanation: "'Dilapidated' describes a building in a state of disrepair or ruin due to age and neglect.",
+    concept: "Descriptive adjectives for physical state",
+    referenceEra: "2025-2026", status: "published"
+  },
+
+  // 6. Pakistan Affairs
+  {
+    id: "UKS-PA-001", subject: "Pakistan Affairs", topic: "Constitutional Milestones", difficulty: "Beginner",
+    statement: "On which exact date did Pakistan's first Constituent Assembly pass the historic Objectives Resolution?",
+    options: ["12 March 1949", "14 August 1947", "23 March 1956", "11 September 1948"],
+    correctIndex: 0,
+    explanation: "Moved by Prime Minister Liaquat Ali Khan, the Objectives Resolution was adopted on 12 March 1949 as the foundational framework for future constitutions.",
+    concept: "Early constitutional history of Pakistan",
+    referenceEra: "2025-2026", status: "published"
+  },
+  {
+    id: "UKS-PA-002", subject: "Pakistan Affairs", topic: "Nuclear & Defence History", difficulty: "Beginner",
+    statement: "Pakistan conducted its first series of nuclear tests at Ras Koh Hills in Chagai on which date?",
+    options: ["28 May 1998", "23 March 1998", "14 August 1999", "6 September 1997"],
+    correctIndex: 0,
+    explanation: "On 28 May 1998 (commemorated annually as Youm-e-Takbeer), Pakistan tested nuclear devices in Chagai District, Balochistan.",
+    concept: "National defence milestones",
+    referenceEra: "2025-2026", status: "published"
+  },
+  {
+    id: "UKS-PA-003", subject: "Pakistan Affairs", topic: "Water Diplomacy", difficulty: "Intermediate",
+    statement: "Which international financial institution brokered the 1960 Indus Waters Treaty between Pakistan and India?",
+    options: ["World Bank", "International Monetary Fund", "Asian Development Bank", "United Nations Security Council"],
+    correctIndex: 0,
+    explanation: "The World Bank (then IBRD) mediated and signed as a third-party guarantor to the Indus Waters Treaty on 19 September 1960.",
+    concept: "Bilateral treaties and resource sharing",
+    referenceEra: "2025-2026", status: "published"
+  },
+  {
+    id: "UKS-PA-004", subject: "Pakistan Affairs", topic: "Economic Institutions", difficulty: "Beginner",
+    statement: "Who formally inaugurated the State Bank of Pakistan on 1 July 1948?",
+    options: ["Quaid-e-Azam Muhammad Ali Jinnah", "Liaquat Ali Khan", "Khawaja Nazimuddin", "Zahid Hussain"],
+    correctIndex: 0,
+    explanation: "Quaid-e-Azam Muhammad Ali Jinnah inaugurated the State Bank of Pakistan in Karachi on 1 July 1948, with Zahid Hussain as its first Governor.",
+    concept: "Foundational state institutions",
+    referenceEra: "2021-2023", status: "published"
+  },
+
+  // 7. Islamic Studies
+  {
+    id: "UKS-IS-001", subject: "Islamic Studies", topic: "Seerah & Treaties", difficulty: "Beginner",
+    statement: "In which Hijri year was the Treaty of Hudaibiya concluded between the Muslims of Madinah and the Quraysh of Makkah?",
+    options: ["6 A.H.", "2 A.H.", "8 A.H.", "10 A.H."],
+    correctIndex: 0,
+    explanation: "The Treaty of Hudaibiya took place in Dhul Qi'dah 6 A.H. (628 CE) and is termed 'Fatah-al-Mubeen' (a manifest victory) in Surah Al-Fath.",
+    concept: "Chronology of major Seerah events",
+    referenceEra: "2025-2026", status: "published"
+  },
+  {
+    id: "UKS-IS-002", subject: "Islamic Studies", topic: "Quranic Sciences", difficulty: "Beginner",
+    statement: "Which Surah of the Holy Quran uniquely contains the phrase 'Bismillah' twice?",
+    options: ["Surah An-Naml", "Surah At-Tawbah", "Surah Al-Baqarah", "Surah Al-Kahf"],
+    correctIndex: 0,
+    explanation: "Surah An-Naml (Chapter 27) begins with Bismillah and includes it a second time in Verse 30 within Prophet Sulaiman's (A.S.) letter.",
+    concept: "Structural features of Quranic chapters",
+    referenceEra: "2025-2026", status: "published"
+  },
+  {
+    id: "UKS-IS-003", subject: "Islamic Studies", topic: "Islamic Jurisprudence & Worship", difficulty: "Intermediate",
+    statement: "Under what specific environmental condition is Salat-ul-Istisqa offered in congregation?",
+    options: ["During severe drought and prolonged shortage of rain", "During a total solar eclipse", "Before embarking on a long journey", "When seeking guidance between two lawful choices"],
+    correctIndex: 0,
+    explanation: "Salat-ul-Istisqa is a special prayer offered to supplicate Allah for rainfall during periods of drought.",
+    concept: "Special congregational prayers in Fiqh",
+    referenceEra: "2025-2026", status: "published"
+  },
+  {
+    id: "UKS-IS-004", subject: "Islamic Studies", topic: "Prophets & Titles", difficulty: "Intermediate",
+    statement: "Which Prophet is honored in Islamic tradition with the title 'Khalilullah' (Friend of Allah)?",
+    options: ["Hazrat Ibrahim (A.S.)", "Hazrat Musa (A.S.)", "Hazrat Isa (A.S.)", "Hazrat Nooh (A.S.)"],
+    correctIndex: 0,
+    explanation: "Hazrat Ibrahim (A.S.) is known as Khalilullah, while Hazrat Musa (A.S.) is Kalimullah.",
+    concept: "Titles of the Prophets in the Quran",
+    referenceEra: "2021-2023", status: "published"
+  },
+
+  // 8. General Knowledge
+  {
+    id: "UKS-GK-001", subject: "General Knowledge", topic: "International Organizations", difficulty: "Beginner",
+    statement: "In which European city is the principal seat of the International Court of Justice (ICJ) located?",
+    options: ["The Hague", "Geneva", "Brussels", "Vienna"],
+    correctIndex: 0,
+    explanation: "The ICJ, the principal judicial organ of the United Nations, is headquartered at the Peace Palace in The Hague, Netherlands.",
+    concept: "Headquarters of UN principal organs",
+    referenceEra: "2025-2026", status: "published"
+  },
+  {
+    id: "UKS-GK-002", subject: "General Knowledge", topic: "World Currencies & Capitals", difficulty: "Intermediate",
+    statement: "What is the official national currency of Ukraine?",
+    options: ["Hryvnia", "Zloty", "Forint", "Lev"],
+    correctIndex: 0,
+    explanation: "The Ukrainian hryvnia (UAH) has served as Ukraine's official currency since 1996.",
+    concept: "Global currencies",
+    referenceEra: "2025-2026", status: "published"
+  },
+  {
+    id: "UKS-GK-003", subject: "General Knowledge", topic: "United Nations System", difficulty: "Beginner",
+    statement: "How many non-permanent members serve two-year terms on the United Nations Security Council?",
+    options: ["10", "5", "15", "12"],
+    correctIndex: 0,
+    explanation: "The UN Security Council comprises 15 members in total: 5 permanent veto-holding members and 10 non-permanent members elected for two-year terms.",
+    concept: "Composition of the UN Security Council",
+    referenceEra: "2021-2023", status: "published"
+  },
+
+  // 9. Current Affairs
+  {
+    id: "UKS-CA-001", subject: "Current Affairs", topic: "Regional Cooperation (SCO)", difficulty: "Intermediate",
+    statement: "At which summit in June 2017 was Pakistan formally admitted as a full member of the Shanghai Cooperation Organisation (SCO)?",
+    options: ["Astana Summit, Kazakhstan", "Tashkent Summit, Uzbekistan", "Bishkek Summit, Kyrgyzstan", "Dushanbe Summit, Tajikistan"],
+    correctIndex: 0,
+    explanation: "Pakistan and India became full members of the SCO on 9 June 2017 during the Heads of State Council summit in Astana.",
+    concept: "Pakistan's multilateral regional memberships",
+    referenceEra: "2021-2023", status: "published"
+  },
+  {
+    id: "UKS-CA-002", subject: "Current Affairs", topic: "Global Institutions", difficulty: "Intermediate",
+    statement: "Which organization coordinates global civil aviation standards and recommended practices (SARPs) from its headquarters in Montreal, Canada?",
+    options: ["International Civil Aviation Organization (ICAO)", "International Air Transport Association (IATA)", "World Meteorological Organization (WMO)", "International Maritime Organization (IMO)"],
+    correctIndex: 0,
+    explanation: "ICAO is a specialized agency of the United Nations based in Montreal that establishes international air navigation and aviation security standards.",
+    concept: "International aviation governance",
+    referenceEra: "2021-2023", status: "published"
+  },
+  {
+    id: "UKS-CA-003", subject: "Current Affairs", topic: "Global Demographics", difficulty: "Beginner",
+    statement: "According to United Nations demographic assessments, which country holds the status of the world's most populous nation?",
+    options: ["India", "China", "United States", "Indonesia"],
+    correctIndex: 0,
+    explanation: "UN population estimates confirm India surpassed China to become the world's most populous country.",
+    concept: "Contemporary global demographic shifts",
+    referenceEra: "2025-2026", status: "published"
+  },
+
+  // 10. World Geography
+  {
+    id: "UKS-WG-001", subject: "World Geography", topic: "Maritime Canals & Straits", difficulty: "Beginner",
+    statement: "Which two major bodies of water are directly linked by the Suez Canal in Egypt?",
+    options: ["Mediterranean Sea and Red Sea", "Red Sea and Persian Gulf", "Black Sea and Aegean Sea", "Atlantic Ocean and Pacific Ocean"],
+    correctIndex: 0,
+    explanation: "Opened in 1869, the Suez Canal provides a direct maritime route between the Mediterranean Sea and the Red Sea.",
+    concept: "Strategic global waterways",
+    referenceEra: "2025-2026", status: "published"
+  },
+  {
+    id: "UKS-WG-002", subject: "World Geography", topic: "Oceanography", difficulty: "Beginner",
+    statement: "In which oceanic trench is the Challenger Deep, the deepest known point on Earth's seabed, situated?",
+    options: ["Mariana Trench", "Java Trench", "Puerto Rico Trench", "Tonga Trench"],
+    correctIndex: 0,
+    explanation: "The Mariana Trench in the western Pacific Ocean reaches a depth of nearly 11,000 meters.",
+    concept: "Major bathymetric features",
+    referenceEra: "2025-2026", status: "published"
+  },
+  {
+    id: "UKS-WG-003", subject: "World Geography", topic: "Landlocked Nations", difficulty: "Advanced",
+    statement: "Which pair of nations consists exclusively of doubly or completely landlocked states without direct ocean coastlines?",
+    options: ["Hungary and Uganda", "Kenya and Hungary", "Uganda and Tanzania", "Croatia and Hungary"],
+    correctIndex: 0,
+    explanation: "Neither Hungary (in Central Europe) nor Uganda (in East Africa) possesses a marine coastline, whereas Kenya, Tanzania, and Croatia border seas/oceans.",
+    concept: "Political geography and maritime access",
+    referenceEra: "2025-2026", status: "published"
+  },
+
+  // 11. Pakistan Geography
+  {
+    id: "UKS-PG-001", subject: "Pakistan Geography", topic: "Strategic Corridors & Borders", difficulty: "Intermediate",
+    statement: "Which narrow strip of Afghan territory separates Pakistan's northern region from Tajikistan?",
+    options: ["Wakhan Corridor", "Khyber Corridor", "Bolan Pass", "Gomal Valley"],
+    correctIndex: 0,
+    explanation: "The Wakhan Corridor in Badakhshan Province of Afghanistan stretches eastward to China, separating Gilgit-Baltistan (Pakistan) from Tajikistan.",
+    concept: "Geopolitical borders of Pakistan",
+    referenceEra: "2025-2026", status: "published"
+  },
+  {
+    id: "UKS-PG-002", subject: "Pakistan Geography", topic: "Mountain Passes", difficulty: "Beginner",
+    statement: "The Lowari Pass and Lowari Tunnel provide an essential all-weather road connection between Dir and which northern district?",
+    options: ["Chitral", "Skardu", "Hunza", "Kohistan"],
+    correctIndex: 0,
+    explanation: "Lowari Pass connects Upper Dir with Chitral in Khyber Pakhtunkhwa.",
+    concept: "Mountain passes of northern Pakistan",
+    referenceEra: "2025-2026", status: "published"
+  },
+  {
+    id: "UKS-PG-003", subject: "Pakistan Geography", topic: "Rivers & Doabs", difficulty: "Intermediate",
+    statement: "In Punjab's riverine geography, what is the fertile interfluve lying between the Ravi and Beas rivers called?",
+    options: ["Bari Doab", "Rechna Doab", "Chaj Doab", "Sindh Sagar Doab"],
+    correctIndex: 0,
+    explanation: "Bari Doab derives its name from Beas and Ravi; Rechna lies between Ravi and Chenab, and Chaj lies between Chenab and Jhelum.",
+    concept: "Indus Basin riverine topography",
+    referenceEra: "2025-2026", status: "published"
+  },
+
+  // 12. Everyday Science
+  {
+    id: "UKS-ES-001", subject: "Everyday Science", topic: "Human Physiology", difficulty: "Beginner",
+    statement: "Which inorganic mineral compound forms the primary structural matrix of human bones and teeth?",
+    options: ["Calcium Phosphate", "Sodium Chloride", "Potassium Nitrate", "Magnesium Sulphate"],
+    correctIndex: 0,
+    explanation: "Calcium phosphate (specifically hydroxyapatite) gives bones and tooth enamel their rigidity and strength.",
+    concept: "Biochemistry of the skeletal system",
+    referenceEra: "2025-2026", status: "published"
+  },
+  {
+    id: "UKS-ES-002", subject: "Everyday Science", topic: "Earth Sciences & Chemistry", difficulty: "Beginner",
+    statement: "Which metallic element is the most abundant metal in the Earth's continental crust?",
+    options: ["Aluminium", "Iron", "Copper", "Titanium"],
+    correctIndex: 0,
+    explanation: "Aluminium makes up roughly 8.1% of the Earth's crust by weight, making it the most abundant metal (behind non-metals oxygen and silicon).",
+    concept: "Geochemical composition of the lithosphere",
+    referenceEra: "2025-2026", status: "published"
+  },
+  {
+    id: "UKS-ES-003", subject: "Everyday Science", topic: "Optics & Vision", difficulty: "Intermediate",
+    statement: "Which type of optical lens is prescribed to correct myopia (nearsightedness)?",
+    options: ["Concave lens", "Convex lens", "Cylindrical prism", "Bifocal mirror"],
+    correctIndex: 0,
+    explanation: "A diverging (concave) lens spreads light rays slightly before they enter the eye so the image focuses directly on the retina rather than in front of it.",
+    concept: "Refractive eye defects and corrective optics",
+    referenceEra: "2025-2026", status: "published"
+  },
+
+  // 13. Computer Knowledge
+  {
+    id: "UKS-CK-001", subject: "Computer Knowledge", topic: "Internet & Web Fundamentals", difficulty: "Beginner",
+    statement: "What does the standard web acronym 'URL' stand for?",
+    options: ["Uniform Resource Locator", "Universal Routing Link", "Unified Retrieval Language", "User Registry Location"],
+    correctIndex: 0,
+    explanation: "A Uniform Resource Locator (URL) specifies the unique address and retrieval protocol of a resource on the Internet.",
+    concept: "Web addressing protocols",
+    referenceEra: "2021-2023", status: "published"
+  },
+  {
+    id: "UKS-CK-002", subject: "Computer Knowledge", topic: "Office Productivity Software", difficulty: "Beginner",
+    statement: "In Microsoft Word, which keyboard shortcut aligns selected paragraph text flush with the left margin?",
+    options: ["Ctrl + L", "Ctrl + E", "Ctrl + R", "Ctrl + J"],
+    correctIndex: 0,
+    explanation: "Ctrl + L applies left alignment; Ctrl + E centers text, Ctrl + R aligns right, and Ctrl + J justifies text.",
+    concept: "Word processor formatting shortcuts",
+    referenceEra: "2021-2023", status: "published"
+  },
+  {
+    id: "UKS-CK-003", subject: "Computer Knowledge", topic: "Data Storage Units", difficulty: "Intermediate",
+    statement: "Using decimal SI storage notation (1 GB = 1,000 MB), how many gigabytes are equivalent to 1,550 megabytes?",
+    options: ["1.55 GB", "15.5 GB", "0.155 GB", "155 GB"],
+    correctIndex: 0,
+    explanation: "Dividing 1,550 MB by 1,000 yields 1.55 GB.",
+    concept: "Digital storage unit conversions",
+    referenceEra: "2016-2020", status: "published"
+  },
+
+  // 14. Mathematics
+  {
+    id: "UKS-MT-001", subject: "Mathematics", topic: "Percentage & Income Comparison", difficulty: "Intermediate",
+    statement: "If Officer A's monthly allowance is 25% lower than Officer B's allowance, by what percentage is Officer B's allowance higher than Officer A's?",
+    options: ["33.33%", "25%", "20%", "30%"],
+    correctIndex: 0,
+    explanation: "Let B = 100, so A = 75. The difference is 25. Relative to A, (25 / 75) × 100 = 33.33%.",
+    concept: "Asymmetric percentage change",
+    referenceEra: "2025-2026", status: "published"
+  },
+  {
+    id: "UKS-MT-002", subject: "Mathematics", topic: "Work and Time", difficulty: "Intermediate",
+    statement: "Two technicians, Bilal and Kamran, can inspect a terminal together in 15 hours. Kamran alone completes the inspection in 20 hours. How many hours will Bilal take working alone?",
+    options: ["60 hours", "35 hours", "45 hours", "30 hours"],
+    correctIndex: 0,
+    explanation: "Combined 1-hour rate = 1/15. Kamran's rate = 1/20. Bilal's rate = 1/15 - 1/20 = (4 - 3)/60 = 1/60, so 60 hours.",
+    concept: "Reciprocal work-rate equations",
+    referenceEra: "2025-2026", status: "published"
+  },
+  {
+    id: "UKS-MT-003", subject: "Mathematics", topic: "Profit and Loss", difficulty: "Advanced",
+    statement: "A vendor purchases 42 safety vests for the same amount he receives by selling 28 safety vests. Calculate his percentage profit.",
+    options: ["50%", "33.33%", "42%", "28%"],
+    correctIndex: 0,
+    explanation: "Profit = (42 - 28) / 28 × 100 = 14 / 28 × 100 = 50%.",
+    concept: "Unit-equivalence profit calculation",
+    referenceEra: "2021-2023", status: "published"
+  },
+
+  // 15. Analytical Reasoning
+  {
+    id: "UKS-AR-001", subject: "Analytical Reasoning", topic: "Blood Relations", difficulty: "Intermediate",
+    statement: "Pointing to a portrait, a man who has no brothers says, 'The father of the girl in this picture is the only son of my father.' How is the girl related to the man?",
+    options: ["His daughter", "His sister", "His niece", "His cousin"],
+    correctIndex: 0,
+    explanation: "Since the man has no brothers, 'the only son of my father' is the man himself. Thus, he is the girl's father, and she is his daughter.",
+    concept: "Deductive kinship mapping",
+    referenceEra: "2025-2026", status: "published"
+  },
+  {
+    id: "UKS-AR-002", subject: "Analytical Reasoning", topic: "Age Problems", difficulty: "Intermediate",
+    statement: "A supervisor is currently 38 years old. When his son was born, the supervisor's age equaled the son's present age. How old was the son 5 years ago?",
+    options: ["14 years", "19 years", "15 years", "12 years"],
+    correctIndex: 0,
+    explanation: "Let the son's current age be x. Then 38 - x = x => 2x = 38 => x = 19. Five years ago, the son was 19 - 5 = 14 years old.",
+    concept: "Linear age difference equations",
+    referenceEra: "2025-2026", status: "published"
+  },
+  {
+    id: "UKS-AR-003", subject: "Analytical Reasoning", topic: "Logical Rate Puzzles", difficulty: "Beginner",
+    statement: "If 40 dairy cows consume 40 sacks of fodder in 40 days, how many days will 1 cow take to consume 1 sack of fodder at the same rate?",
+    options: ["40 days", "1 day", "10 days", "80 days"],
+    correctIndex: 0,
+    explanation: "Each cow eats 1 sack over the full 40-day period; therefore, 1 cow still requires 40 days to finish 1 sack.",
+    concept: "Proportional invariance in rate problems",
+    referenceEra: "2025-2026", status: "published"
+  },
+
+  // 16. Intelligence Tests
+  {
+    id: "UKS-IT-001", subject: "Intelligence Tests", topic: "Number Series", difficulty: "Intermediate",
+    statement: "Identify the next integer in the quadratic-difference sequence: 2, 5, 12, 23, 38, 57, ?",
+    options: ["80", "76", "82", "78"],
+    correctIndex: 0,
+    explanation: "Successive differences increase by 4: +3, +7, +11, +15, +19. The next difference is +23, giving 57 + 23 = 80.",
+    concept: "Second-order arithmetic progressions",
+    referenceEra: "2025-2026", status: "published"
+  },
+  {
+    id: "UKS-IT-002", subject: "Intelligence Tests", topic: "Alternating Cube & Square Series", difficulty: "Advanced",
+    statement: "Determine the missing number in the paired pattern: 1, 1, 8, 4, 27, 9, ?",
+    options: ["64", "16", "36", "81"],
+    correctIndex: 0,
+    explanation: "Odd positions are cubes (1³, 2³, 3³, 4³ = 64) while even positions are squares (1², 2², 3² = 9).",
+    concept: "Interleaved power sequences",
+    referenceEra: "2025-2026", status: "published"
+  },
+  {
+    id: "UKS-IT-003", subject: "Intelligence Tests", topic: "Verbal Analogies", difficulty: "Beginner",
+    statement: "Complete the functional analogy: Appreciation : Reward :: Crime : ?",
+    options: ["Punishment", "Investigation", "Trial", "Witness"],
+    correctIndex: 0,
+    explanation: "Appreciation leads to a reward as a direct consequence, just as a crime leads to punishment.",
+    concept: "Cause-and-consequence analogies",
+    referenceEra: "2025-2026", status: "published"
+  },
+
+  // 17. History
+  {
+    id: "UKS-HS-001", subject: "History", topic: "Colonial Bengal", difficulty: "Beginner",
+    statement: "Which British Viceroy enacted the administrative Partition of Bengal in 1905?",
+    options: ["Lord Curzon", "Lord Mountbatten", "Lord Linlithgow", "Lord Wavell"],
+    correctIndex: 0,
+    explanation: "Lord Curzon partitioned Bengal into two provinces in 1905; the partition was later annulled in 1911 under King George V.",
+    concept: "British administrative policies in South Asia",
+    referenceEra: "2025-2026", status: "published"
+  },
+  {
+    id: "UKS-HS-002", subject: "History", topic: "Mughal Era", difficulty: "Intermediate",
+    statement: "Raja Todar Mal, renowned for standardizing land revenue assessment systems, served as finance minister under which Mughal Emperor?",
+    options: ["Akbar", "Babur", "Aurangzeb", "Shah Jahan"],
+    correctIndex: 0,
+    explanation: "Raja Todar Mal was one of Emperor Akbar's Navaratnas and introduced the Dahsala revenue system.",
+    concept: "Mughal administrative reforms",
+    referenceEra: "2025-2026", status: "published"
+  },
+  {
+    id: "UKS-HS-003", subject: "History", topic: "Ancient Civilizations", difficulty: "Beginner",
+    statement: "In which modern-day country were the principal archaeological centers of the Gandhara civilization (such as Taxila) located?",
+    options: ["Pakistan", "Iran", "Uzbekistan", "Sri Lanka"],
+    correctIndex: 0,
+    explanation: "The core of ancient Gandhara, including Taxila and the Peshawar Valley, lies in present-day northern Pakistan.",
+    concept: "South Asian archaeological heritage",
+    referenceEra: "2025-2026", status: "published"
+  },
+
+  // 18. Constitution and Civics
+  {
+    id: "UKS-CC-001", subject: "Constitution and Civics", topic: "Constitutional Evolution", difficulty: "Beginner",
+    statement: "Which constitution formally proclaimed Pakistan an 'Islamic Republic' for the first time on 23 March 1956?",
+    options: ["Constitution of 1956", "Constitution of 1962", "Constitution of 1973", "Government of India Act 1935"],
+    correctIndex: 0,
+    explanation: "The 1956 Constitution came into force on 23 March 1956, establishing Pakistan as an Islamic Republic with a parliamentary form of government.",
+    concept: "Pakistan's constitutional milestones",
+    referenceEra: "2025-2026", status: "published"
+  },
+  {
+    id: "UKS-CC-002", subject: "Constitution and Civics", topic: "Parliament & Senate", difficulty: "Intermediate",
+    statement: "Under Pakistan's 1973 Constitution, what is the full tenure of an elected Senator, and after how many years are elections held for half of the Senate seats?",
+    options: ["6-year term; elections every 3 years", "5-year term; elections every 5 years", "4-year term; elections every 2 years", "6-year term; elections every 2 years"],
+    correctIndex: 0,
+    explanation: "The Senate of Pakistan is a permanent legislative body whose members serve 6-year terms, with half retiring every 3 years.",
+    concept: "Bicameral legislature mechanics",
+    referenceEra: "2025-2026", status: "published"
+  },
+  {
+    id: "UKS-CC-003", subject: "Constitution and Civics", topic: "1973 Constitution Basics", difficulty: "Beginner",
+    statement: "On which date did the Constitution of the Islamic Republic of Pakistan (1973) come into effect?",
+    options: ["14 August 1973", "10 April 1973", "12 April 1973", "23 March 1973"],
+    correctIndex: 0,
+    explanation: "Passed by the National Assembly on 10 April 1973, the 1973 Constitution was enforced on 14 August 1973.",
+    concept: "Enforcement of the 1973 Constitution",
+    referenceEra: "2016-2020", status: "published"
+  },
+
+  // 19. ASF Departmental Knowledge
+  {
+    id: "UKS-ASF-001", subject: "ASF Departmental Knowledge", topic: "ASF Act 1975 – Statutory Mandate", difficulty: "Beginner",
+    statement: "Under which legislative enactment was Pakistan's Airports Security Force (ASF) established?",
+    options: ["Airports Security Force Act, 1975", "Civil Aviation Authority Ordinance, 1982", "Anti-Terrorism Act, 1997", "Pakistan Air Force Act, 1953"],
+    correctIndex: 0,
+    explanation: "The Airports Security Force Act, 1975 (Act LXXVII of 1975) established ASF to protect civil airports, aircraft, and aviation installations.",
+    concept: "Statutory foundation of ASF",
+    referenceEra: "2021-2023", status: "published"
+  },
+  {
+    id: "UKS-ASF-002", subject: "ASF Departmental Knowledge", topic: "Administrative Control", difficulty: "Intermediate",
+    statement: "Following federal administrative restructuring, the Airports Security Force operates as an attached department under which Federal Ministry/Division?",
+    options: ["Ministry of Defence / Aviation Division", "Ministry of Interior", "Ministry of Communications", "Ministry of Foreign Affairs"],
+    correctIndex: 0,
+    explanation: "ASF functions under the federal Aviation Division / Ministry of Defence (placed under Aviation Division in 2013 and integrated with Defence/Aviation governance).",
+    concept: "Federal administrative hierarchy of ASF",
+    referenceEra: "2021-2023", status: "published"
+  },
+  {
+    id: "UKS-ASF-003", subject: "ASF Departmental Knowledge", topic: "ASF Act 1975 – Delegation of Powers", difficulty: "Advanced",
+    statement: "According to the Airports Security Force Act, 1975, which specific authority of the Federal Government cannot be delegated to the Director General of ASF?",
+    options: ["The power to make statutory rules under Section 11", "The power to deploy personnel at domestic aerodromes", "The power to inspect passenger baggage", "The power to coordinate with airport managers"],
+    correctIndex: 0,
+    explanation: "While operational and administrative powers may be delegated to the Director General, the rule-making power under Section 11 remains exclusively with the Federal Government.",
+    concept: "Delegation limits under ASF Act 1975",
+    referenceEra: "2021-2023", status: "published"
+  },
+  {
+    id: "UKS-ASF-004", subject: "ASF Departmental Knowledge", topic: "Disciplinary Code & Service Rules", difficulty: "Intermediate",
+    statement: "In matters of discipline, rewards, and punishments, officers and members of the Airports Security Force are governed by which military statute?",
+    options: ["Pakistan Army Act, 1952", "Police Order, 2002", "Civil Servants Act, 1973", "Frontier Corps Ordinance, 1959"],
+    correctIndex: 0,
+    explanation: "Under Section 7A of the ASF Act, officers and members of ASF are subject to the Pakistan Army Act, 1952 for discipline and service offenses.",
+    concept: "Disciplinary framework of ASF personnel",
+    referenceEra: "2021-2023", status: "published"
+  },
+
+  // 20. Airport Security and Aviation Basics
+  {
+    id: "UKS-AV-001", subject: "Airport Security and Aviation Basics", topic: "Unlawful Interference & Hijacking", difficulty: "Beginner",
+    statement: "In international civil aviation security terminology, what defines the offense of 'aircraft hijacking'?",
+    options: ["Unlawful seizure or exercise of control of an aircraft by force or threat", "Delayed departure caused by adverse runway weather", "Unauthorized photography inside a public terminal lobby", "Routine customs inspection of diplomatic cargo"],
+    correctIndex: 0,
+    explanation: "Under ICAO Annex 17 and the Hague Convention, hijacking is the unlawful seizure of an aircraft in flight or on the ground through force, threat, or intimidation.",
+    concept: "Acts of unlawful interference",
+    referenceEra: "2021-2023", status: "published"
+  },
+  {
+    id: "UKS-AV-002", subject: "Airport Security and Aviation Basics", topic: "Perimeter & Airside Protection", difficulty: "Beginner",
+    statement: "What is the primary operational purpose of installing high-security perimeter fencing and intrusion barriers around an aerodrome?",
+    options: ["Preventing unauthorized human entry, wildlife intrusion, and terrorist infiltration onto airside zones", "Reducing aircraft engine noise for nearby residents", "Directing taxiing aircraft toward passenger gates", "Measuring surface wind speed across the runway"],
+    correctIndex: 0,
+    explanation: "Perimeter fencing establishes a physical boundary separating landside public areas from restricted airside runways and aprons.",
+    concept: "Access control and perimeter defense",
+    referenceEra: "2021-2023", status: "published"
+  },
+  {
+    id: "UKS-AV-003", subject: "Airport Security and Aviation Basics", topic: "Inter-Agency Airport Coordination", difficulty: "Intermediate",
+    statement: "Which specialized federal agency works alongside ASF at Pakistani international airports to detect and interdict illicit drug trafficking?",
+    options: ["Anti-Narcotics Force (ANF)", "National Highway Authority (NHA)", "Pakistan Meteorological Department (PMD)", "Securities and Exchange Commission (SECP)"],
+    correctIndex: 0,
+    explanation: "The Anti-Narcotics Force (ANF) leads counter-narcotics interdiction at airports and ports while ASF maintains overall aviation security.",
+    concept: "Multi-agency airport security architecture",
+    referenceEra: "2016-2020", status: "published"
+  },
+  {
+    id: "UKS-AV-004", subject: "Airport Security and Aviation Basics", topic: "Civil Aviation Definition", difficulty: "Intermediate",
+    statement: "Which term encompasses scheduled public air transport as well as non-commercial aerial work operations?",
+    options: ["Air Service", "Airspace Sovereignty", "Runway Incursion", "Airside Apron"],
+    correctIndex: 0,
+    explanation: "An 'Air Service' refers to any scheduled or non-scheduled air transport service performed by aircraft for public transport of passengers, mail, or cargo.",
+    concept: "Civil aviation regulatory definitions",
+    referenceEra: "2021-2023", status: "published"
+  }
+];
+
+// ==================== 3. STATE & STORAGE MANAGEMENT ====================
+const STORAGE_KEYS = {
+  QUESTIONS: "uks_asf_questions_v1",
+  HISTORY: "uks_asf_history_v1",
+  WRONG_IDS: "uks_asf_wrong_ids_v1",
+  BOOKMARKS: "uks_asf_bookmarks_v1"
+};
+
+let questionBank = [];
+let testHistory = [];
+let wrongQuestionIds = [];
+let bookmarkedIds = [];
+
+let activeExam = null;
+let lastExamConfig = null;
+let timerInterval = null;
+let examStartTime = 0;
+
+function loadAppData() {
+  try {
+    const savedQ = localStorage.getItem(STORAGE_KEYS.QUESTIONS);
+    questionBank = savedQ ? JSON.parse(savedQ) : [...INITIAL_QUESTIONS];
+    if (!savedQ) localStorage.setItem(STORAGE_KEYS.QUESTIONS, JSON.stringify(questionBank));
+
+    testHistory = JSON.parse(localStorage.getItem(STORAGE_KEYS.HISTORY) || "[]");
+    wrongQuestionIds = JSON.parse(localStorage.getItem(STORAGE_KEYS.WRONG_IDS) || "[]");
+    bookmarkedIds = JSON.parse(localStorage.getItem(STORAGE_KEYS.BOOKMARKS) || "[]");
+  } catch (e) {
+    questionBank = [...INITIAL_QUESTIONS];
+  }
+}
+
+function saveQuestionsToStorage() {
+  localStorage.setItem(STORAGE_KEYS.QUESTIONS, JSON.stringify(questionBank));
+}
+
+function saveStudentProgress() {
+  localStorage.setItem(STORAGE_KEYS.HISTORY, JSON.stringify(testHistory));
+  localStorage.setItem(STORAGE_KEYS.WRONG_IDS, JSON.stringify(wrongQuestionIds));
+  localStorage.setItem(STORAGE_KEYS.BOOKMARKS, JSON.stringify(bookmarkedIds));
+}
+
+function getPublishedQuestions() {
+  return questionBank.filter(q => q.status === "published");
+}
+
+// ==================== 4. NAVIGATION & HOME RENDERING ====================
+function switchView(viewName) {
+  document.querySelectorAll(".view").forEach(v => v.classList.remove("active"));
+  document.getElementById(`view-${viewName}`).classList.add("active");
+
+  document.querySelectorAll(".nav-btn").forEach(btn => {
+    btn.classList.toggle("active", btn.dataset.view === viewName);
+  });
+
+  if (viewName === "home") renderHome();
+  if (viewName === "bank") renderBankExplorer();
+  if (viewName === "dashboard") renderStudentDashboard();
+  if (viewName === "admin") renderAdminPanel();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function renderHome() {
+  const pub = getPublishedQuestions();
+  const avgScore = testHistory.length
+    ? Math.round(testHistory.reduce((acc, t) => acc + t.percentage, 0) / testHistory.length)
+    : 0;
+
+  document.getElementById("hero-stats").innerHTML = `
+    <div class="hero-stat-box"><strong>${pub.length}</strong><span>Active Original MCQs</span></div>
+    <div class="hero-stat-box"><strong>${SUBJECTS.length}</strong><span>Syllabus Categories</span></div>
+    <div class="hero-stat-box"><strong>${testHistory.length}</strong><span>Tests Completed</span></div>
+    <div class="hero-stat-box"><strong>${avgScore}%</strong><span>Your Average Score</span></div>
+  `;
+
+  const grid = document.getElementById("home-subject-grid");
+  grid.innerHTML = SUBJECTS.map(subj => {
+    const count = pub.filter(q => q.subject === subj).length;
+    return `
+      <div class="subject-item" onclick="startSubjectQuickTest('${subj.replace(/'/g, "\'")}')">
+        <div>
+          <strong>${subj}</strong>
+          <small>${count} Original MCQs</small>
+        </div>
+        <span class="badge badge-navy">Practice &rarr;</span>
+      </div>
+    `;
+  }).join("");
+}
+
+// ==================== 5. TEST GENERATION & RANDOMIZATION ====================
+function shuffleArray(arr) {
+  const copy = [...arr];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
+function prepareExamQuestions(rawList) {
+  return shuffleArray(rawList).map(q => {
+    const indexedOptions = q.options.map((text, idx) => ({
+      text,
+      isCorrect: idx === q.correctIndex
+    }));
+    const shuffledOptions = shuffleArray(indexedOptions);
+    const newCorrectIndex = shuffledOptions.findIndex(o => o.isCorrect);
+    return {
+      ...q,
+      shuffledOptions: shuffledOptions.map(o => o.text),
+      shuffledCorrectIndex: newCorrectIndex,
+      userAnswer: null,
+      markedForReview: false
+    };
+  });
+}
+
+function launchTestEngine(config) {
+  const pub = getPublishedQuestions();
+  let pool = pub;
+
+  if (config.subject && config.subject !== "ALL") {
+    pool = pool.filter(q => q.subject === config.subject);
+  }
+  if (config.topic && config.topic !== "ALL") {
+    pool = pool.filter(q => q.topic === config.topic);
+  }
+  if (config.difficulty && config.difficulty !== "ALL") {
+    pool = pool.filter(q => q.difficulty === config.difficulty);
+  }
+  if (config.era && config.era !== "ALL") {
+    pool = pool.filter(q => q.referenceEra === config.era);
+  }
+  if (config.customPool) {
+    pool = config.customPool;
+  }
+
+  if (!pool.length) {
+    alert("No published questions match your selected filters. Try broadening your selection or adding MCQs in the Admin Panel.");
+    return;
+  }
+
+  const count = Math.min(config.count || 20, pool.length);
+  const selected = prepareExamQuestions(pool).slice(0, count);
+
+  lastExamConfig = { ...config };
+  activeExam = {
+    title: config.title,
+    mode: config.mode || "EXAM",
+    questions: selected,
+    currentIndex: 0,
+    durationSeconds: (config.durationMinutes || 20) * 60,
+    remainingSeconds: (config.durationMinutes || 20) * 60,
+    tabWarnings: 0,
+    visibilityLog: [],
+    submitted: false
+  };
+
+  examStartTime = Date.now();
+  document.getElementById("exam-title").textContent = activeExam.title;
+  updateIntegrityHeader();
+  startExamTimer();
+  switchView("exam");
+  renderCurrentQuestion();
+  renderQuestionPalette();
+}
+
+function startPresetTest(preset) {
+  const pub = getPublishedQuestions();
+  if (preset === "ASI_MOCK") {
+    launchTestEngine({
+      title: "Full-Length ASF ASI (BPS-11) Mock Examination",
+      mode: "EXAM",
+      count: Math.min(50, pub.length),
+      durationMinutes: 45
+    });
+  } else if (preset === "CORPORAL_MOCK") {
+    launchTestEngine({
+      title: "Full-Length ASF Corporal (BPS-07) Mock Examination",
+      mode: "EXAM",
+      count: Math.min(40, pub.length),
+      durationMinutes: 35
+    });
+  } else if (preset === "DAILY_CHALLENGE") {
+    const today = new Date().toISOString().slice(0, 10);
+    let hash = 0;
+    for (let i = 0; i < today.length; i++) hash = (hash * 31 + today.charCodeAt(i)) % 100000;
+    const sorted = [...pub].sort((a, b) => ((a.id.charCodeAt(4) + hash) % 97) - ((b.id.charCodeAt(4) + hash) % 97));
+    launchTestEngine({
+      title: `Daily Practice Challenge (${today})`,
+      mode: "EXAM",
+      customPool: sorted.slice(0, 15),
+      count: 15,
+      durationMinutes: 15
+    });
+  }
+}
+
+function startRandomTest(count, minutes) {
+  const pub = getPublishedQuestions();
+  launchTestEngine({
+    title: `Random ${count} MCQs Practice Assessment`,
+    mode: "EXAM",
+    count: Math.min(count, pub.length),
+    durationMinutes: minutes
+  });
+}
+
+function startSubjectQuickTest(subject) {
+  launchTestEngine({
+    title: `${subject} – Practice Session`,
+    mode: "PRACTICE",
+    subject: subject,
+    count: 15,
+    durationMinutes: 15
+  });
+}
+
+function startWeakAreasTest() {
+  const pub = getPublishedQuestions();
+  const weakPool = pub.filter(q => wrongQuestionIds.includes(q.id));
+  if (weakPool.length >= 3) {
+    launchTestEngine({
+      title: "Adaptive Weak Areas & Missed Questions Drill",
+      mode: "PRACTICE",
+      customPool: weakPool,
+      count: Math.min(20, weakPool.length),
+      durationMinutes: 20
+    });
+  } else {
+    alert("You currently have fewer than 3 recorded weak/missed questions. Launching an Intermediate/Advanced mixed diagnostic test instead.");
+    launchTestEngine({
+      title: "Diagnostic Challenge (Intermediate & Advanced)",
+      mode: "PRACTICE",
+      customPool: pub.filter(q => q.difficulty !== "Beginner"),
+      count: 15,
+      durationMinutes: 15
+    });
+  }
+}
+
+function startIncorrectPoolTest() {
+  const pub = getPublishedQuestions();
+  const pool = pub.filter(q => wrongQuestionIds.includes(q.id));
+  if (!pool.length) return alert("No incorrect questions recorded yet!");
+  launchTestEngine({
+    title: "Review & Retest Incorrect Questions",
+    mode: "PRACTICE",
+    customPool: pool,
+    count: pool.length,
+    durationMinutes: Math.max(5, pool.length)
+  });
+}
+
+function startBookmarkedTest() {
+  const pub = getPublishedQuestions();
+  const pool = pub.filter(q => bookmarkedIds.includes(q.id));
+  if (!pool.length) return alert("No bookmarked questions saved yet!");
+  launchTestEngine({
+    title: "Bookmarked Questions Revision Test",
+    mode: "PRACTICE",
+    customPool: pool,
+    count: pool.length,
+    durationMinutes: Math.max(5, pool.length)
+  });
+}
+
+function repeatLastTest() {
+  if (lastExamConfig) launchTestEngine(lastExamConfig);
+  else switchView("home");
+}
+
+let currentModalKind = "SUBJECT";
+function openCustomModal(kind) {
+  currentModalKind = kind;
+  const subjSel = document.getElementById("cfg-subject");
+  subjSel.innerHTML = SUBJECTS.map(s => `<option value="${s}">${s}</option>`).join("");
+
+  document.getElementById("modal-subject-wrap").style.display = (kind === "SUBJECT" || kind === "TOPIC") ? "block" : "none";
+  document.getElementById("modal-topic-wrap").style.display = (kind === "TOPIC") ? "block" : "none";
+  document.getElementById("modal-era-wrap").style.display = (kind === "YEAR_TREND") ? "block" : "none";
+
+  document.getElementById("modal-title").textContent =
+    kind === "SUBJECT" ? "Configure Subject-Wise Test" :
+    kind === "TOPIC" ? "Configure Topic-Wise Practice" :
+    "Configure Previous-Paper Topic Practice (2016–2026)";
+
+  if (kind === "TOPIC") populateTopicsForSubject();
+  document.getElementById("custom-modal").classList.add("open");
+}
+
+function populateTopicsForSubject() {
+  const subj = document.getElementById("cfg-subject").value;
+  const topics = [...new Set(getPublishedQuestions().filter(q => q.subject === subj).map(q => q.topic))];
+  document.getElementById("cfg-topic").innerHTML = topics.length
+    ? topics.map(t => `<option value="${t}">${t}</option>`).join("")
+    : `<option value="ALL">All Topics</option>`;
+}
+
+function closeCustomModal() {
+  document.getElementById("custom-modal").classList.remove("open");
+}
+
+function launchConfiguredTest() {
+  const subj = currentModalKind === "YEAR_TREND" ? "ALL" : document.getElementById("cfg-subject").value;
+  const topic = currentModalKind === "TOPIC" ? document.getElementById("cfg-topic").value : "ALL";
+  const era = currentModalKind === "YEAR_TREND" ? document.getElementById("cfg-era").value : "ALL";
+  const difficulty = document.getElementById("cfg-difficulty").value;
+  const count = parseInt(document.getElementById("cfg-count").value, 10) || 15;
+  const duration = parseInt(document.getElementById("cfg-duration").value, 10) || 15;
+  const mode = document.getElementById("cfg-mode").value;
+
+  closeCustomModal();
+  launchTestEngine({
+    title: currentModalKind === "YEAR_TREND" ? `Past-Paper Concept Practice (${era})` : `${subj} Test`,
+    subject: subj,
+    topic: topic,
+    era: era,
+    difficulty: difficulty,
+    count: count,
+    durationMinutes: duration,
+    mode: mode
+  });
+}
+
+// ==================== 6. EXAM ENGINE UI & ANTI-CHEATING ====================
+function startExamTimer() {
+  clearInterval(timerInterval);
+  updateTimerDisplay();
+  timerInterval = setInterval(() => {
+    if (!activeExam || activeExam.submitted) {
+      clearInterval(timerInterval);
+      return;
+    }
+    activeExam.remainingSeconds--;
+    updateTimerDisplay();
+    if (activeExam.remainingSeconds <= 0) {
+      clearInterval(timerInterval);
+      finalizeExam("Time Expired (Auto-Submitted)");
+    }
+  }, 1000);
+}
+
+function updateTimerDisplay() {
+  const el = document.getElementById("exam-timer");
+  const mins = Math.floor(Math.max(0, activeExam.remainingSeconds) / 60);
+  const secs = Math.max(0, activeExam.remainingSeconds) % 60;
+  el.textContent = `${String(mins).padStart(2, "0")}:${String(secs).padStart(2, "0")}`;
+  el.classList.toggle("danger", activeExam.remainingSeconds <= 60);
+}
+
+function renderCurrentQuestion() {
+  const q = activeExam.questions[activeExam.currentIndex];
+  const total = activeExam.questions.length;
+  const answeredCount = activeExam.questions.filter(item => item.userAnswer !== null).length;
+
+  document.getElementById("exam-progress-bar").style.width = `${Math.round((answeredCount / total) * 100)}%`;
+
+  const isBookmarked = bookmarkedIds.includes(q.id);
+  document.getElementById("q-meta").innerHTML = `
+    <span class="badge badge-navy">Question ${activeExam.currentIndex + 1} of ${total}</span>
+    <span class="badge">${q.subject}</span>
+    <span class="badge">${q.topic}</span>
+    <span class="badge badge-gold">${q.difficulty}</span>
+    <span class="badge">ID: ${q.id}</span>
+  `;
+
+  const stmtEl = document.getElementById("q-statement");
+  stmtEl.textContent = q.statement;
+  stmtEl.classList.toggle("urdu-text", /[؀-ۿ]/.test(q.statement));
+
+  const letters = ["A", "B", "C", "D"];
+  const isPracticeRevealed = activeExam.mode === "PRACTICE" && q.userAnswer !== null;
+
+  document.getElementById("q-options").innerHTML = q.shuffledOptions.map((opt, idx) => {
+    let cls = "option-btn";
+    if (q.userAnswer === idx) cls += " selected";
+    if (isPracticeRevealed) {
+      if (idx === q.shuffledCorrectIndex) cls += " correct";
+      else if (q.userAnswer === idx) cls += " wrong";
+    }
+    return `
+      <button class="${cls}" ${activeExam.submitted ? "disabled" : ""} onclick="selectOption(${idx})">
+        <span class="opt-letter">${letters[idx]}</span>
+        <span>${opt}</span>
+      </button>
+    `;
+  }).join("");
+
+  const expBox = document.getElementById("q-instant-explanation");
+  if (isPracticeRevealed) {
+    expBox.style.display = "block";
+    const isRight = q.userAnswer === q.shuffledCorrectIndex;
+    expBox.innerHTML = `
+      <strong style="color:${isRight ? "var(--green)" : "var(--red)"};">
+        ${isRight ? "Correct Answer!" : "Incorrect Answer."}
+      </strong>
+      <p style="margin-top:0.3rem;">${q.explanation}</p>
+      <small style="color:var(--slate-600);">Learning Concept: ${q.concept}</small>
+    `;
+  } else {
+    expBox.style.display = "none";
+  }
+
+  document.getElementById("btn-prev").disabled = activeExam.currentIndex === 0;
+  document.getElementById("btn-next").disabled = activeExam.currentIndex === total - 1;
+  document.getElementById("btn-review").textContent = q.markedForReview ? "Unmark Review" : "Mark for Review";
+  document.getElementById("btn-bookmark").textContent = isBookmarked ? "Bookmarked ★" : "Bookmark ☆";
+}
+
+function selectOption(idx) {
+  if (!activeExam || activeExam.submitted) return;
+  activeExam.questions[activeExam.currentIndex].userAnswer = idx;
+  renderCurrentQuestion();
+  renderQuestionPalette();
+}
+
+function clearCurrentAnswer() {
+  if (!activeExam || activeExam.submitted) return;
+  activeExam.questions[activeExam.currentIndex].userAnswer = null;
+  renderCurrentQuestion();
+  renderQuestionPalette();
+}
+
+function toggleMarkReview() {
+  if (!activeExam || activeExam.submitted) return;
+  const q = activeExam.questions[activeExam.currentIndex];
+  q.markedForReview = !q.markedForReview;
+  renderCurrentQuestion();
+  renderQuestionPalette();
+}
+
+function toggleBookmarkCurrent() {
+  const q = activeExam.questions[activeExam.currentIndex];
+  if (bookmarkedIds.includes(q.id)) {
+    bookmarkedIds = bookmarkedIds.filter(id => id !== q.id);
+  } else {
+    bookmarkedIds.push(q.id);
+  }
+  saveStudentProgress();
+  renderCurrentQuestion();
+}
+
+function navigateQuestion(delta) {
+  const next = activeExam.currentIndex + delta;
+  if (next >= 0 && next < activeExam.questions.length) {
+    activeExam.currentIndex = next;
+    renderCurrentQuestion();
+    renderQuestionPalette();
+  }
+}
+
+function jumpToQuestion(index) {
+  activeExam.currentIndex = index;
+  renderCurrentQuestion();
+  renderQuestionPalette();
+}
+
+function renderQuestionPalette() {
+  const qs = activeExam.questions;
+  document.getElementById("question-palette").innerHTML = qs.map((q, i) => {
+    let cls = "pal-btn";
+    if (i === activeExam.currentIndex) cls += " current";
+    if (q.userAnswer !== null) cls += " answered";
+    if (q.markedForReview) cls += " review";
+    return `<button class="${cls}" onclick="jumpToQuestion(${i})">${i + 1}</button>`;
+  }).join("");
+
+  const answered = qs.filter(q => q.userAnswer !== null).length;
+  const review = qs.filter(q => q.markedForReview).length;
+  document.getElementById("palette-summary").textContent =
+    `Answered: ${answered} | Unanswered: ${qs.length - answered} | Marked: ${review}`;
+}
+
+function toggleFullScreen() {
+  if (!document.fullscreenElement) {
+    document.documentElement.requestFullscreen().catch(() => {
+      alert("Fullscreen mode was blocked by your mobile/desktop browser settings.");
+    });
+  } else {
+    document.exitFullscreen().catch(() => {});
+  }
+}
+
+function recordIntegrityEvent(reason) {
+  if (!activeExam || activeExam.submitted) return;
+  if (!document.getElementById("view-exam").classList.contains("active")) return;
+  activeExam.tabWarnings++;
+  activeExam.visibilityLog.push(`${new Date().toLocaleTimeString()} – ${reason}`);
+  updateIntegrityHeader();
+}
+
+function updateIntegrityHeader() {
+  if (!activeExam) return;
+  document.getElementById("exam-subtitle").textContent =
+    `Mode: ${activeExam.mode === "EXAM" ? "Examination" : "Instant Practice"} • Window/Tab Focus Warnings: ${activeExam.tabWarnings}`;
+}
+
+document.addEventListener("visibilitychange", () => {
+  if (document.hidden) recordIntegrityEvent("Tab hidden / switched away");
+});
+window.addEventListener("blur", () => {
+  recordIntegrityEvent("Browser window lost focus");
+});
+
+function confirmSubmitExam() {
+  if (!activeExam || activeExam.submitted) return;
+  const total = activeExam.questions.length;
+  const answered = activeExam.questions.filter(q => q.userAnswer !== null).length;
+  document.getElementById("confirm-summary-text").textContent =
+    `You have answered ${answered} out of ${total} questions (${total - answered} unattempted). Once submitted, answers are locked for scoring.`;
+  document.getElementById("confirm-modal").classList.add("open");
+}
+
+// ==================== 7. SCORING, ANALYTICS & RESULT REVIEW ====================
+let lastResultRecord = null;
+
+function finalizeExam(submissionReason) {
+  if (!activeExam || activeExam.submitted) return;
+  activeExam.submitted = true;
+  clearInterval(timerInterval);
+  document.getElementById("confirm-modal").classList.remove("open");
+
+  if (document.fullscreenElement) {
+    document.exitFullscreen().catch(() => {});
+  }
+
+  const timeConsumedSec = Math.max(1, Math.round((Date.now() - examStartTime) / 1000));
+  const total = activeExam.questions.length;
+  let correct = 0;
+  let incorrect = 0;
+  let unattempted = 0;
+
+  const subjectMap = {};
+
+  activeExam.questions.forEach(q => {
+    if (!subjectMap[q.subject]) subjectMap[q.subject] = { total: 0, correct: 0 };
+    subjectMap[q.subject].total++;
+
+    if (q.userAnswer === null) {
+      unattempted++;
+    } else if (q.userAnswer === q.shuffledCorrectIndex) {
+      correct++;
+      subjectMap[q.subject].correct++;
+      wrongQuestionIds = wrongQuestionIds.filter(id => id !== q.id);
+    } else {
+      incorrect++;
+      if (!wrongQuestionIds.includes(q.id)) wrongQuestionIds.push(q.id);
+    }
+  });
+
+  const attempted = correct + incorrect;
+  const percentage = Math.round((correct / total) * 100);
+  const accuracy = attempted > 0 ? Math.round((correct / attempted) * 100) : 0;
+
+  const strongSubjects = [];
+  const weakSubjects = [];
+  Object.entries(subjectMap).forEach(([subj, stat]) => {
+    const pct = Math.round((stat.correct / stat.total) * 100);
+    if (pct >= 70) strongSubjects.push(`${subj} (${pct}%)`);
+    else weakSubjects.push(`${subj} (${pct}%)`);
+  });
+
+  const record = {
+    id: "ATT-" + Date.now(),
+    date: new Date().toLocaleString(),
+    title: activeExam.title,
+    total,
+    correct,
+    incorrect,
+    unattempted,
+    percentage,
+    accuracy,
+    timeConsumedSec,
+    tabWarnings: activeExam.tabWarnings,
+    submissionReason,
+    subjectMap,
+    strongSubjects,
+    weakSubjects,
+    questionsSnapshot: activeExam.questions
+  };
+
+  lastResultRecord = record;
+  testHistory.unshift(record);
+  saveStudentProgress();
+
+  renderResultView(record);
+  switchView("result");
+}
+
+function renderResultView(rec) {
+  const mins = Math.floor(rec.timeConsumedSec / 60);
+  const secs = rec.timeConsumedSec % 60;
+
+  document.getElementById("result-kpis").innerHTML = `
+    <div class="kpi-card"><strong>${rec.correct} / ${rec.total}</strong><span>Obtained Marks</span></div>
+    <div class="kpi-card"><strong>${rec.percentage}%</strong><span>Overall Score</span></div>
+    <div class="kpi-card"><strong>${rec.accuracy}%</strong><span>Attempt Accuracy</span></div>
+    <div class="kpi-card"><strong style="color:var(--green);">${rec.correct}</strong><span>Correct Answers</span></div>
+    <div class="kpi-card"><strong style="color:var(--red);">${rec.incorrect}</strong><span>Incorrect Answers</span></div>
+    <div class="kpi-card"><strong>${rec.unattempted}</strong><span>Unattempted</span></div>
+    <div class="kpi-card"><strong>${mins}m ${secs}s</strong><span>Time Consumed</span></div>
+  `;
+
+  document.getElementById("result-subject-bars").innerHTML = Object.entries(rec.subjectMap).map(([subj, st]) => {
+    const pct = Math.round((st.correct / st.total) * 100);
+    return `
+      <div class="bar-row">
+        <div class="bar-label"><span>${subj}</span><span>${st.correct}/${st.total} (${pct}%)</span></div>
+        <div class="bar-track"><div class="bar-fill" style="width:${pct}%; background:${pct >= 70 ? "var(--green)" : pct >= 40 ? "var(--navy-700)" : "var(--red)"};"></div></div>
+      </div>
+    `;
+  }).join("");
+
+  document.getElementById("result-insights").innerHTML = `
+    <p style="font-size:0.86rem; margin-bottom:0.5rem;"><strong>Submission Trigger:</strong> ${rec.submissionReason}</p>
+    <p style="font-size:0.86rem; margin-bottom:0.5rem;"><strong>Strong Subjects (&ge;70%):</strong> ${rec.strongSubjects.length ? rec.strongSubjects.join(", ") : "None in this session"}</p>
+    <p style="font-size:0.86rem; margin-bottom:0.5rem;"><strong>Weak Subjects (&lt;70%):</strong> ${rec.weakSubjects.length ? rec.weakSubjects.join(", ") : "All subjects &ge;70%"}</p>
+    <p style="font-size:0.86rem;"><strong>Integrity Warnings Logged:</strong> ${rec.tabWarnings} focus/tab switches</p>
+  `;
+
+  renderResultReview("ALL");
+}
+
+function renderResultReview(filterType) {
+  if (!lastResultRecord) return;
+  const letters = ["A", "B", "C", "D"];
+  const filtered = lastResultRecord.questionsSnapshot.filter(q => {
+    if (filterType === "INCORRECT") return q.userAnswer !== null && q.userAnswer !== q.shuffledCorrectIndex;
+    if (filterType === "UNATTEMPTED") return q.userAnswer === null;
+    return true;
+  });
+
+  if (!filtered.length) {
+    document.getElementById("result-review-list").innerHTML = `<p style="color:var(--slate-600); font-size:0.9rem;">No questions match this filter category.</p>`;
+    return;
+  }
+
+  document.getElementById("result-review-list").innerHTML = filtered.map((q, idx) => {
+    const isCorrect = q.userAnswer === q.shuffledCorrectIndex;
+    const isUnattempted = q.userAnswer === null;
+    const statusBadge = isUnattempted
+      ? `<span class="badge">Unattempted</span>`
+      : isCorrect
+        ? `<span class="badge badge-green">Correct</span>`
+        : `<span class="badge badge-red">Incorrect</span>`;
+
+    return `
+      <div style="border:1px solid var(--slate-200); border-radius:10px; padding:1rem; margin-bottom:0.85rem;">
+        <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.5rem;">
+          <div><span class="badge badge-navy">${q.subject}</span> <span class="badge">${q.topic}</span></div>
+          ${statusBadge}
+        </div>
+        <p style="font-weight:700; margin-bottom:0.6rem;">${idx + 1}. ${q.statement}</p>
+        <div style="display:grid; gap:0.35rem; font-size:0.86rem; margin-bottom:0.65rem;">
+          ${q.shuffledOptions.map((opt, i) => {
+            let style = "padding:0.4rem 0.65rem; border-radius:6px; border:1px solid var(--slate-200);";
+            if (i === q.shuffledCorrectIndex) style = "padding:0.4rem 0.65rem; border-radius:6px; background:var(--green-light); border:1px solid var(--green); font-weight:700;";
+            else if (i === q.userAnswer) style = "padding:0.4rem 0.65rem; border-radius:6px; background:var(--red-light); border:1px solid var(--red);";
+            return `<div style="${style}"><strong>${letters[i]}.</strong> ${opt} ${i === q.shuffledCorrectIndex ? "✓ (Correct)" : i === q.userAnswer ? "✗ (Your Choice)" : ""}</div>`;
+          }).join("")}
+        </div>
+        <div class="explanation-box" style="margin-top:0;">
+          <strong>Explanation:</strong> ${q.explanation}
+        </div>
+      </div>
+    `;
+  }).join("");
+}
+
+// ==================== 8. QUESTION BANK EXPLORER ====================
+function initSubjectDropdowns() {
+  const filterSubj = document.getElementById("filter-subject");
+  filterSubj.innerHTML = `<option value="ALL">All 20 Subjects</option>` +
+    SUBJECTS.map(s => `<option value="${s}">${s}</option>`).join("");
+
+  const admSubj = document.getElementById("adm-subject");
+  admSubj.innerHTML = SUBJECTS.map(s => `<option value="${s}">${s}</option>`).join("");
+}
+
+function renderBankExplorer() {
+  const pub = getPublishedQuestions();
+  document.getElementById("bank-count-badge").textContent = `${pub.length} Published Original MCQs`;
+
+  const subj = document.getElementById("filter-subject").value;
+  const diff = document.getElementById("filter-difficulty").value;
+  const query = document.getElementById("filter-search").value.trim().toLowerCase();
+
+  const list = pub.filter(q => {
+    if (subj !== "ALL" && q.subject !== subj) return false;
+    if (diff !== "ALL" && q.difficulty !== diff) return false;
+    if (query && !(`${q.id} ${q.subject} ${q.topic} ${q.statement}`.toLowerCase().includes(query))) return false;
+    return true;
+  });
+
+  const letters = ["A", "B", "C", "D"];
+  document.getElementById("bank-list").innerHTML = list.length ? list.map(q => `
+    <div style="border:1px solid var(--slate-200); border-radius:10px; padding:1rem; margin-bottom:0.8rem;">
+      <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.4rem; margin-bottom:0.45rem;">
+        <div>
+          <span class="badge badge-navy">${q.subject}</span>
+          <span class="badge">${q.topic}</span>
+          <span class="badge badge-gold">${q.difficulty}</span>
+          <span class="badge">ID: ${q.id}</span>
+        </div>
+        <button class="btn btn-sm btn-outline" onclick="toggleBookmarkById('${q.id}')">
+          ${bookmarkedIds.includes(q.id) ? "Bookmarked ★" : "Bookmark ☆"}
+        </button>
+      </div>
+      <p style="font-weight:700; margin-bottom:0.5rem;">${q.statement}</p>
+      <ul style="list-style:none; display:grid; gap:0.3rem; font-size:0.86rem; margin-bottom:0.55rem;">
+        ${q.options.map((o, i) => `
+          <li style="padding:0.35rem 0.6rem; border-radius:6px; background:${i === q.correctIndex ? "var(--green-light)" : "var(--slate-100)"}; font-weight:${i === q.correctIndex ? "700" : "400"};">
+            ${letters[i]}. ${o} ${i === q.correctIndex ? "✓" : ""}
+          </li>
+        `).join("")}
+      </ul>
+      <div style="font-size:0.83rem; color:var(--slate-700); background:var(--navy-50); padding:0.6rem 0.8rem; border-radius:6px;">
+        <strong>Explanation:</strong> ${q.explanation}
+      </div>
+    </div>
+  `).join("") : `<p style="color:var(--slate-600);">No MCQs found matching your filter criteria.</p>`;
+}
+
+function toggleBookmarkById(id) {
+  if (bookmarkedIds.includes(id)) bookmarkedIds = bookmarkedIds.filter(x => x !== id);
+  else bookmarkedIds.push(id);
+  saveStudentProgress();
+  renderBankExplorer();
+}
+
+// ==================== 9. STUDENT DASHBOARD ====================
+function renderStudentDashboard() {
+  const attempts = testHistory.length;
+  const avg = attempts ? Math.round(testHistory.reduce((s, t) => s + t.percentage, 0) / attempts) : 0;
+  const highest = attempts ? Math.max(...testHistory.map(t => t.percentage)) : 0;
+  const totalSec = testHistory.reduce((s, t) => s + t.timeConsumedSec, 0);
+  const totalMins = Math.round(totalSec / 60);
+
+  document.getElementById("dash-kpis").innerHTML = `
+    <div class="kpi-card"><strong>${attempts}</strong><span>Tests Attempted</span></div>
+    <div class="kpi-card"><strong>${avg}%</strong><span>Average Score</span></div>
+    <div class="kpi-card"><strong>${highest}%</strong><span>Highest Score</span></div>
+    <div class="kpi-card"><strong>${totalMins} min</strong><span>Total Study Time</span></div>
+    <div class="kpi-card"><strong>${wrongQuestionIds.length}</strong><span>Weak/Missed Pool</span></div>
+    <div class="kpi-card"><strong>${bookmarkedIds.length}</strong><span>Saved Bookmarks</span></div>
+  `;
+
+  const agg = {};
+  testHistory.forEach(t => {
+    Object.entries(t.subjectMap || {}).forEach(([subj, st]) => {
+      if (!agg[subj]) agg[subj] = { total: 0, correct: 0 };
+      agg[subj].total += st.total;
+      agg[subj].correct += st.correct;
+    });
+  });
+
+  const subjEntries = Object.entries(agg);
+  document.getElementById("dash-subject-chart").innerHTML = subjEntries.length
+    ? subjEntries.map(([subj, st]) => {
+        const pct = Math.round((st.correct / st.total) * 100);
+        return `
+          <div class="bar-row">
+            <div class="bar-label"><span>${subj}</span><span>${st.correct}/${st.total} (${pct}%)</span></div>
+            <div class="bar-track"><div class="bar-fill" style="width:${pct}%;"></div></div>
+          </div>
+        `;
+      }).join("")
+    : `<p style="font-size:0.86rem; color:var(--slate-600);">Complete at least one test to generate your subject-wise mastery chart.</p>`;
+
+  const weakSubjs = subjEntries.filter(([, st]) => (st.correct / st.total) < 0.7).map(([s]) => s);
+  const recList = weakSubjs.length ? weakSubjs : ["ASF Departmental Knowledge", "Airport Security and Aviation Basics", "Mathematics", "English Grammar"];
+  document.getElementById("dash-recommendations").innerHTML = recList.slice(0, 5).map(s => `
+    <div style="display:flex; justify-content:space-between; align-items:center; padding:0.55rem 0; border-bottom:1px solid var(--slate-200);">
+      <span style="font-size:0.86rem; font-weight:600;">${s}</span>
+      <button class="btn btn-sm btn-outline" onclick="startSubjectQuickTest('${s.replace(/'/g, "\'")}')">Practice</button>
+    </div>
+  `).join("");
+
+  document.getElementById("dash-history-table").innerHTML = testHistory.length ? `
+    <table>
+      <thead><tr><th>Date</th><th>Test Name</th><th>Score</th><th>Accuracy</th><th>Time</th></tr></thead>
+      <tbody>
+        ${testHistory.slice(0, 10).map(t => `
+          <tr>
+            <td>${t.date}</td>
+            <td><strong>${t.title}</strong></td>
+            <td>${t.correct}/${t.total} (${t.percentage}%)</td>
+            <td>${t.accuracy}%</td>
+            <td>${Math.floor(t.timeConsumedSec / 60)}m ${t.timeConsumedSec % 60}s</td>
+          </tr>
+        `).join("")}
+      </tbody>
+    </table>
+  ` : `<p style="font-size:0.86rem; color:var(--slate-600);">No examination attempts recorded yet.</p>`;
+
+  document.getElementById("wrong-count").textContent = wrongQuestionIds.length;
+  document.getElementById("saved-count").textContent = bookmarkedIds.length;
+
+  const wrongQs = questionBank.filter(q => wrongQuestionIds.includes(q.id));
+  document.getElementById("dash-wrong-list").innerHTML = wrongQs.length
+    ? wrongQs.slice(0, 8).map(q => `<div style="font-size:0.83rem; padding:0.45rem 0; border-bottom:1px solid var(--slate-200);"><strong>[${q.subject}]</strong> ${q.statement}</div>`).join("")
+    : `<p style="font-size:0.84rem; color:var(--slate-600);">No incorrect questions in your review queue.</p>`;
+
+  const savedQs = questionBank.filter(q => bookmarkedIds.includes(q.id));
+  document.getElementById("dash-saved-list").innerHTML = savedQs.length
+    ? savedQs.slice(0, 8).map(q => `<div style="font-size:0.83rem; padding:0.45rem 0; border-bottom:1px solid var(--slate-200);"><strong>[${q.subject}]</strong> ${q.statement}</div>`).join("")
+    : `<p style="font-size:0.84rem; color:var(--slate-600);">No bookmarked questions saved yet.</p>`;
+}
+
+function resetStudentProgress() {
+  if (!confirm("Reset all local test history, incorrect question logs, and bookmarks?")) return;
+  testHistory = [];
+  wrongQuestionIds = [];
+  bookmarkedIds = [];
+  saveStudentProgress();
+  renderStudentDashboard();
+}
+
+// ==================== 10. ADMIN PANEL & ORIGINALITY/DUPLICATE CHECK ====================
+let isAdminUnlocked = false;
+
+function unlockAdmin() {
+  const pin = document.getElementById("admin-pin").value.trim();
+  if (pin === "UKS2026") {
+    isAdminUnlocked = true;
+    document.getElementById("admin-login-box").style.display = "none";
+    document.getElementById("admin-workspace").style.display = "block";
+    renderAdminPanel();
+  } else {
+    alert("Invalid Admin Passcode. Use UKS2026 for this local demo.");
+  }
+}
+
+function lockAdmin() {
+  isAdminUnlocked = false;
+  document.getElementById("admin-pin").value = "";
+  document.getElementById("admin-login-box").style.display = "block";
+  document.getElementById("admin-workspace").style.display = "none";
+}
+
+function renderAdminPanel() {
+  if (!isAdminUnlocked) return;
+  renderAdminTable();
+  document.getElementById("admin-results-table").innerHTML = testHistory.length ? `
+    <table>
+      <thead><tr><th>Attempt ID</th><th>Date</th><th>Assessment</th><th>Score</th><th>Tab Warnings</th></tr></thead>
+      <tbody>
+        ${testHistory.map(t => `
+          <tr>
+            <td>${t.id}</td>
+            <td>${t.date}</td>
+            <td>${t.title}</td>
+            <td>${t.correct}/${t.total} (${t.percentage}%)</td>
+            <td>${t.tabWarnings}</td>
+          </tr>
+        `).join("")}
+      </tbody>
+    </table>
+  ` : `<p style="font-size:0.84rem; color:var(--slate-600);">No student test submissions recorded in this session yet.</p>`;
+}
+
+function renderAdminTable() {
+  const qFilter = (document.getElementById("admin-search").value || "").toLowerCase();
+  const filtered = questionBank.filter(q =>
+    `${q.id} ${q.subject} ${q.topic} ${q.statement}`.toLowerCase().includes(qFilter)
+  );
+
+  document.getElementById("admin-q-tbody").innerHTML = filtered.map(q => `
+    <tr>
+      <td><strong>${q.id}</strong></td>
+      <td>${q.subject}<br><small style="color:var(--slate-600);">${q.topic}</small></td>
+      <td>${q.statement}</td>
+      <td>
+        <span class="badge ${q.status === "published" ? "badge-green" : q.status === "flagged" ? "badge-red" : "badge-gold"}">
+          ${q.status}
+        </span>
+      </td>
+      <td style="white-space:nowrap;">
+        <button class="btn btn-sm btn-outline" onclick="editAdminQuestion('${q.id}')">Edit</button>
+        <button class="btn btn-sm btn-warning" onclick="togglePublishStatus('${q.id}')">Toggle Status</button>
+        <button class="btn btn-sm btn-danger" onclick="deleteAdminQuestion('${q.id}')">Delete</button>
+      </td>
+    </tr>
+  `).join("");
+}
+
+function saveAdminQuestion() {
+  const editId = document.getElementById("edit-q-id").value.trim();
+  const subject = document.getElementById("adm-subject").value;
+  const topic = document.getElementById("adm-topic").value.trim() || "General Concept";
+  const difficulty = document.getElementById("adm-difficulty").value;
+  const referenceEra = document.getElementById("adm-ref").value.trim() || "2025-2026";
+  const statement = document.getElementById("adm-statement").value.trim();
+  const optA = document.getElementById("adm-opt-a").value.trim();
+  const optB = document.getElementById("adm-opt-b").value.trim();
+  const optC = document.getElementById("adm-opt-c").value.trim();
+  const optD = document.getElementById("adm-opt-d").value.trim();
+  const correctIndex = parseInt(document.getElementById("adm-correct").value, 10);
+  const concept = document.getElementById("adm-concept").value.trim() || topic;
+  const status = document.getElementById("adm-status").value;
+  const explanation = document.getElementById("adm-explanation").value.trim();
+
+  if (!statement || !optA || !optB || !optC || !optD || !explanation) {
+    return alert("Please fill in the question statement, all four options, and the explanation before saving.");
+  }
+
+  const duplicateMatch = findSimilarQuestion(statement, editId);
+  if (duplicateMatch) {
+    const proceed = confirm(`Similarity Warning (${Math.round(duplicateMatch.similarity * 100)}% overlap with ${duplicateMatch.id}): "${duplicateMatch.statement}". Do you still want to save this item?`);
+    if (!proceed) return;
+  }
+
+  const record = {
+    id: editId || `UKS-CUSTOM-${String(questionBank.length + 1).padStart(3, "0")}`,
+    subject,
+    topic,
+    difficulty,
+    statement,
+    options: [optA, optB, optC, optD],
+    correctIndex,
+    explanation,
+    concept,
+    referenceEra,
+    status
+  };
+
+  if (editId) {
+    const idx = questionBank.findIndex(q => q.id === editId);
+    if (idx !== -1) questionBank[idx] = record;
+  } else {
+    questionBank.unshift(record);
+  }
+
+  saveQuestionsToStorage();
+  clearAdminForm();
+  renderAdminTable();
+  alert("Original MCQ saved successfully to UKS Academy Question Bank!");
+}
+
+function editAdminQuestion(id) {
+  const q = questionBank.find(item => item.id === id);
+  if (!q) return;
+  document.getElementById("admin-form-title").textContent = `Editing MCQ: ${q.id}`;
+  document.getElementById("edit-q-id").value = q.id;
+  document.getElementById("adm-subject").value = q.subject;
+  document.getElementById("adm-topic").value = q.topic;
+  document.getElementById("adm-difficulty").value = q.difficulty;
+  document.getElementById("adm-ref").value = q.referenceEra || "";
+  document.getElementById("adm-statement").value = q.statement;
+  document.getElementById("adm-opt-a").value = q.options[0];
+  document.getElementById("adm-opt-b").value = q.options[1];
+  document.getElementById("adm-opt-c").value = q.options[2];
+  document.getElementById("adm-opt-d").value = q.options[3];
+  document.getElementById("adm-correct").value = String(q.correctIndex);
+  document.getElementById("adm-concept").value = q.concept || "";
+  document.getElementById("adm-status").value = q.status;
+  document.getElementById("adm-explanation").value = q.explanation;
+  window.scrollTo({ top: 150, behavior: "smooth" });
+}
+
+function clearAdminForm() {
+  document.getElementById("admin-form-title").textContent = "Add New Original MCQ";
+  document.getElementById("edit-q-id").value = "";
+  ["adm-topic", "adm-ref", "adm-statement", "adm-opt-a", "adm-opt-b", "adm-opt-c", "adm-opt-d", "adm-concept", "adm-explanation"].forEach(id => {
+    document.getElementById(id).value = "";
+  });
+}
+
+function togglePublishStatus(id) {
+  const q = questionBank.find(item => item.id === id);
+  if (!q) return;
+  q.status = q.status === "published" ? "flagged" : q.status === "flagged" ? "unpublished" : "published";
+  saveQuestionsToStorage();
+  renderAdminTable();
+}
+
+function deleteAdminQuestion(id) {
+  if (!confirm(`Delete question ${id} permanently?`)) return;
+  questionBank = questionBank.filter(q => q.id !== id);
+  saveQuestionsToStorage();
+  renderAdminTable();
+}
+
+function tokenize(str) {
+  return new Set(str.toLowerCase().replace(/[^a-z0-9؀-ۿ\s]/g, "").split(/\s+/).filter(w => w.length > 2));
+}
+
+function jaccardSimilarity(strA, strB) {
+  const setA = tokenize(strA);
+  const setB = tokenize(strB);
+  if (!setA.size || !setB.size) return 0;
+  let intersection = 0;
+  setA.forEach(w => { if (setB.has(w)) intersection++; });
+  return intersection / (setA.size + setB.size - intersection);
+}
+
+function findSimilarQuestion(statement, excludeId) {
+  for (const q of questionBank) {
+    if (q.id === excludeId) continue;
+    const sim = jaccardSimilarity(statement, q.statement);
+    if (sim >= 0.65) return { id: q.id, statement: q.statement, similarity: sim };
+  }
+  return null;
+}
+
+function runDuplicateAudit() {
+  const pairs = [];
+  for (let i = 0; i < questionBank.length; i++) {
+    for (let j = i + 1; j < questionBank.length; j++) {
+      const sim = jaccardSimilarity(questionBank[i].statement, questionBank[j].statement);
+      if (sim >= 0.55) {
+        pairs.push(`${questionBank[i].id} & ${questionBank[j].id} (${Math.round(sim * 100)}% lexical overlap)`);
+      }
+    }
+  }
+  const flaggedCount = questionBank.filter(q => q.status === "flagged").length;
+  document.getElementById("admin-audit-output").innerHTML = `
+    <div class="alert ${pairs.length ? "alert-warn" : "alert-info"}" style="margin-bottom:0;">
+      <strong>Originality &amp; Quality Audit Complete:</strong> Scanned ${questionBank.length} items.
+      Potential near-duplicates found: <strong>${pairs.length}</strong> ${pairs.length ? "(" + pairs.join("; ") + ")" : "(100% distinct statements)"}.
+      Flagged for editorial verification: <strong>${flaggedCount}</strong>.
+    </div>
+  `;
+}
+
+function exportQuestionsJSON() {
+  const blob = new Blob([JSON.stringify(questionBank, null, 2)], { type: "application/json" });
+  triggerDownload(blob, "uks-academy-asf-question-bank.json");
+}
+
+function exportQuestionsCSV() {
+  const headers = ["id", "subject", "topic", "difficulty", "statement", "optionA", "optionB", "optionC", "optionD", "correctIndex", "explanation", "concept", "referenceEra", "status"];
+  const rows = questionBank.map(q => [
+    q.id, q.subject, q.topic, q.difficulty, q.statement,
+    q.options[0], q.options[1], q.options[2], q.options[3],
+    q.correctIndex, q.explanation, q.concept || "", q.referenceEra || "", q.status
+  ].map(val => `"${String(val).replace(/"/g, '""')}"`).join(","));
+  const csv = [headers.join(","), ...rows].join("
+");
+  triggerDownload(new Blob([csv], { type: "text/csv" }), "uks-academy-asf-question-bank.csv");
+}
+
+function triggerDownload(blob, filename) {
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = filename;
+  a.click();
+  URL.revokeObjectURL(url);
+}
+
+function handleFileImport(event) {
+  const file = event.target.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = function(e) {
+    try {
+      const content = e.target.result;
+      let imported = [];
+      if (file.name.endsWith(".json")) {
+        imported = JSON.parse(content);
+      } else if (file.name.endsWith(".csv")) {
+        const lines = content.split(/?
+/).filter(Boolean);
+        for (let i = 1; i < lines.length; i++) {
+          const cols = parseCSVLine(lines[i]);
+          if (cols.length >= 11) {
+            imported.push({
+              id: cols[0] || `UKS-IMP-${Date.now()}-${i}`,
+              subject: SUBJECTS.includes(cols[1]) ? cols[1] : "General Knowledge",
+              topic: cols[2] || "Imported Topic",
+              difficulty: ["Beginner", "Intermediate", "Advanced"].includes(cols[3]) ? cols[3] : "Intermediate",
+              statement: cols[4],
+              options: [cols[5], cols[6], cols[7], cols[8]],
+              correctIndex: Math.min(3, Math.max(0, parseInt(cols[9], 10) || 0)),
+              explanation: cols[10],
+              concept: cols[11] || cols[2],
+              referenceEra: cols[12] || "2025-2026",
+              status: cols[13] || "published"
+            });
+          }
+        }
+      }
+
+      let added = 0;
+      imported.forEach(item => {
+        if (item.statement && Array.isArray(item.options) && item.options.length === 4) {
+          if (!questionBank.some(existing => existing.id === item.id)) {
+            questionBank.push(item);
+            added++;
+          }
+        }
+      });
+      saveQuestionsToStorage();
+      renderAdminTable();
+      alert(`Successfully imported ${added} new original MCQs into the UKS Academy Question Bank.`);
+    } catch (err) {
+      alert("Error parsing imported file. Ensure valid JSON or CSV structure.");
+    }
+  };
+  reader.readAsText(file);
+}
+
+function parseCSVLine(line) {
+  const result = [];
+  let cur = "";
+  let inQuotes = false;
+  for (let i = 0; i < line.length; i++) {
+    const ch = line[i];
+    if (ch === '"' && line[i + 1] === '"') { cur += '"'; i++; }
+    else if (ch === '"') { inQuotes = !inQuotes; }
+    else if (ch === "," && !inQuotes) { result.push(cur); cur = ""; }
+    else { cur += ch; }
+  }
+  result.push(cur);
+  return result;
+}
+
+// ==================== INITIALIZATION ====================
+loadAppData();
+initSubjectDropdowns();
+renderHome();
+</script>
+</body>
+</html>
